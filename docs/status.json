@@ -1,32 +1,32 @@
 {
- "generated": "2026-12-06T19:16:31Z",
+ "generated": "2026-12-07T04:17:21Z",
  "sources": {
   "atp-community-advisory-committee": {
-   "checked": "2026-12-06T19:16:31Z",
+   "checked": "2026-12-07T04:17:21Z",
    "changed": "2026-12-03T22:07:44Z",
    "since": "2026-09-24T04:43:03Z",
    "hash": "sha256v3:6f101b064deaf13d093b0483e962e9b3dac89af3173cddee8f963afa49615d2c"
   },
   "atp-escribe-portal": {
-   "checked": "2026-12-06T19:16:31Z",
+   "checked": "2026-12-07T04:17:21Z",
    "changed": "2026-12-01T00:05:04Z",
    "since": "2026-10-31T02:25:59Z",
    "hash": "sha256v3:51e9a61b49243be242d7278d0a30632d9acc73da2c3cc810fbfca2180c454373"
   },
   "atp-events-ical": {
-   "checked": "2026-12-06T19:16:31Z",
+   "checked": "2026-12-07T04:17:21Z",
    "changed": "2026-12-04T03:08:58Z",
    "since": "2026-09-24T04:43:03Z",
    "hash": "sha256v3:974cc6c2254f4a1ac85e2f30ad73fac71a3929148c4308e8f5b553c19933b522"
   },
   "campo-events-ical": {
-   "checked": "2026-12-06T19:16:31Z",
+   "checked": "2026-12-07T04:17:21Z",
    "changed": "2026-11-17T19:51:43Z",
    "since": "2026-09-24T04:43:03Z",
    "hash": "sha256v3:7443037d8f89f9eb72fc5394c5727465dda3b3cd3b769fe4cba6136bd312f2ae"
   },
   "campo-meeting-agendas": {
-   "checked": "2026-12-06T19:16:31Z",
+   "checked": "2026-12-07T04:17:21Z",
    "changed": "2026-11-06T17:58:29Z",
    "since": "2026-09-24T04:43:03Z",
    "hash": "sha256v3:8eb1c4939a5d1684bbb0c633ba5c0446388b9f82138c863e2ce372f96928f8e1"
@@ -242,109 +242,109 @@
    "hash": "sha256v3:423c5e9862ede0bb36ae98ab75592f1df400d062ab53a749611e53c173701032"
   },
   "ctrma-board-upcoming": {
-   "checked": "2026-12-06T19:16:31Z",
+   "checked": "2026-12-07T04:17:21Z",
    "changed": "2026-12-04T19:43:29Z",
    "since": "2026-09-24T04:43:03Z",
    "hash": "sha256v3:6aceb744e7edbb79af8a71d1e7cc62d1ed5e4118270692eeaeffc9d4d663a31e"
   },
   "ercot-board-ical": {
-   "checked": "2026-12-06T19:16:31Z",
+   "checked": "2026-12-07T04:17:21Z",
    "changed": "2026-12-01T00:05:04Z",
    "since": "2026-09-26T21:43:34Z",
    "hash": "sha256v3:c8855e2f7ae0a81e89b431551d86e05f528a8ad0302cefa8243af4346de3e97a"
   },
   "ercot-llwg-ical": {
-   "checked": "2026-12-06T19:16:31Z",
+   "checked": "2026-12-07T04:17:21Z",
    "changed": "2026-12-01T00:05:04Z",
    "since": "2026-09-26T21:43:34Z",
    "hash": "sha256v3:60f0b425a5a1cb3d9e9a2206f646ec8eab9e161f36ce806e7b8fbf7e8397a6fe"
   },
   "lcra-board-schedule": {
-   "checked": "2026-12-06T19:16:31Z",
+   "checked": "2026-12-07T04:17:21Z",
    "changed": "2026-12-02T09:01:23Z",
    "since": "2026-09-24T04:43:03Z",
    "hash": "sha256v3:7a9390b748c913a0a0ecae342836f6cf136578efe8a146446f80a143bc318d0d"
   },
   "lcra-water-public-comment": {
-   "checked": "2026-12-06T19:16:31Z",
+   "checked": "2026-12-07T04:17:21Z",
    "changed": "2026-12-02T09:01:23Z",
    "since": "2026-09-24T04:43:03Z",
    "hash": "sha256v3:93e668a9a6426e6b938a9d5468afcc34ff76b2bf87876300fd2753acff99b234"
   },
   "legislature-house-meetings-upcoming": {
-   "checked": "2026-12-06T19:16:31Z",
+   "checked": "2026-12-07T04:17:21Z",
    "changed": "2026-11-09T21:26:59Z",
    "since": "2026-09-24T04:43:03Z",
    "hash": "sha256v3:2f50f350a4fe45c0d9602bae20895a3c31a47f54bb30be9d8313dfb1ba1a6a40"
   },
   "legislature-senate-events": {
-   "checked": "2026-12-06T19:16:31Z",
-   "changed": "2026-12-06T03:58:18Z",
+   "checked": "2026-12-07T04:17:21Z",
+   "changed": "2026-12-07T04:17:21Z",
    "since": "2026-09-24T04:43:03Z",
-   "hash": "sha256v3:0f5bcdbbf69be0ac134c581a43d196b1f95b5f74781db9eb3fe1a00d0e3c9a89"
+   "hash": "sha256v3:128505d2ef71c44142d1b215c892af9d89b03df2e809822ceaf66a7dae3f267d"
   },
   "puc-broadcasts": {
-   "checked": "2026-12-06T19:16:31Z",
+   "checked": "2026-12-07T04:17:21Z",
    "changed": "2026-12-06T19:16:31Z",
    "since": "2026-09-24T04:43:03Z",
    "hash": "sha256v3:b6c175e26102fbe9c04d11a7ee2b88833beb775ad0f625836f730f8dddfe5c64"
   },
   "puc-calendar-rss": {
-   "checked": "2026-12-06T19:16:31Z",
+   "checked": "2026-12-07T04:17:21Z",
    "changed": "2026-12-03T13:27:29Z",
    "since": "2026-09-24T04:43:03Z",
    "hash": "sha256v3:1e7424949ccc3ece813a9e730d3bb47af445d28e049587d7271b3a2deef51367"
   },
   "sos-open-meetings": {
-   "checked": "2026-12-06T19:16:31Z",
+   "checked": "2026-12-07T04:17:21Z",
    "changed": "2026-12-05T19:15:05Z",
    "since": "2026-09-24T04:43:03Z",
    "hash": "sha256v3:d122598a4102e5c4316153409d29579ce50e444b43a499d55abd701daf541504"
   },
   "tpsc-wp-pages": {
-   "checked": "2026-12-06T19:16:31Z",
+   "checked": "2026-12-07T04:17:21Z",
    "changed": "2026-10-15T18:37:59Z",
    "since": "2026-09-24T04:43:03Z",
    "hash": "sha256v3:869c8cfa60c172af680e619a9bf3e814774cbae90af75706326e6fff9ab6373d"
   },
   "tpsc-wp-posts": {
-   "checked": "2026-12-06T19:16:31Z",
+   "checked": "2026-12-07T04:17:21Z",
    "changed": "2026-09-30T02:08:47Z",
    "since": "2026-09-24T04:43:03Z",
    "hash": "sha256v3:1457575f3ff46281a13241217f2bfcdf4848dfccc816b667fabf502ec62c9e06"
   },
   "trailcons-engagement-events": {
-   "checked": "2026-12-06T19:16:31Z",
-   "changed": "2026-12-06T03:58:18Z",
+   "checked": "2026-12-07T04:17:21Z",
+   "changed": "2026-12-07T04:17:21Z",
    "since": "2026-10-02T13:19:58Z",
-   "hash": "sha256v3:9ec6f4d67978f8307b034b7c6dced586b4170fca1b0c7a50d0a21dfe1a94fe76"
+   "hash": "sha256v3:7dc88d28dfa4d0be4428c2db10e9f5784517614592c9b1c6853850b492c4fb96"
   },
   "ttc-meeting-dates": {
-   "checked": "2026-12-06T19:16:31Z",
+   "checked": "2026-12-07T04:17:21Z",
    "changed": "2026-12-02T09:01:23Z",
    "since": "2026-09-24T04:43:03Z",
    "hash": "sha256v3:5e7fd26720fda4ebf333a75b6305ae9cef4b5e5df16c8b9355d0ce884dff25fe"
   },
   "txdot-bpac": {
-   "checked": "2026-12-06T19:16:31Z",
+   "checked": "2026-12-07T04:17:21Z",
    "changed": "2026-11-13T03:25:53Z",
    "since": "2026-09-24T04:43:03Z",
    "hash": "sha256v3:695d2804811cf30be397941eaafb4b03923a4e8bb17d4ebacf56c17502aecdee"
   },
   "txdot-hearings-meetings": {
-   "checked": "2026-12-06T19:16:31Z",
+   "checked": "2026-12-07T04:17:21Z",
    "changed": "2026-11-25T02:08:47Z",
    "since": "2026-09-24T04:43:03Z",
    "hash": "sha256v3:e60cff49356f8feab49661e80e3d4adef6a9066572bf8873487416927dac9394"
   },
   "txdot-ptac": {
-   "checked": "2026-12-06T19:16:31Z",
+   "checked": "2026-12-07T04:17:21Z",
    "changed": "2026-11-13T03:25:53Z",
    "since": "2026-09-24T04:43:03Z",
    "hash": "sha256v3:ecf635a8432f3b5f5e3bb9c76d6e46166192fe0c839db1705e7f5b956c733497"
   },
   "txdot-utp-public-involvement": {
-   "checked": "2026-12-06T19:16:31Z",
+   "checked": "2026-12-07T04:17:21Z",
    "changed": "2026-11-13T03:25:53Z",
    "since": "2026-09-24T04:43:03Z",
    "hash": "sha256v3:76749cc7cb0f60d005e4b58fe153c099927691af0a978406f197acc1a35e6064"
