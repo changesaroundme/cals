@@ -1,6 +1,3 @@
 {
- "network": {
-  "austin: fetch failed": "2026-12-06T19:16:31Z",
-  "capmetro: fetch failed": "2026-12-06T19:16:31Z"
- }
+ "network": {}
 }
