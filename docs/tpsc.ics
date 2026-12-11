@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:tpsc-coalition-meeting-20251211@calendars.changesaroundme.com
-DTSTAMP:20261210T111745Z
+DTSTAMP:20261211T040158Z
 DTSTART;TZID=America/Chicago:20251211T100000
 DTEND;TZID=America/Chicago:20251211T113000
 SUMMARY:TPSC: Coalition Meeting
@@ -46,7 +46,7 @@ X-CAM-ORG:tpsc
 END:VEVENT
 BEGIN:VEVENT
 UID:tpsc-forum-20260506@calendars.changesaroundme.com
-DTSTAMP:20261210T111745Z
+DTSTAMP:20261211T040158Z
 DTSTART;VALUE=DATE:20260506
 SUMMARY:TPSC: Texas Pedestrian Safety Forum
 LOCATION:AT&T Center\, Austin\, TX
@@ -59,7 +59,7 @@ X-CAM-ORG:tpsc
 END:VEVENT
 BEGIN:VEVENT
 UID:tpsc-coalition-meeting-20260820@calendars.changesaroundme.com
-DTSTAMP:20261210T111745Z
+DTSTAMP:20261211T040158Z
 DTSTART;TZID=America/Chicago:20260820T100000
 DTEND;TZID=America/Chicago:20260820T113000
 SUMMARY:TPSC: Coalition Meeting
@@ -82,7 +82,7 @@ X-CAM-ORG:tpsc
 END:VEVENT
 BEGIN:VEVENT
 UID:tpsc-webinar-20260826@calendars.changesaroundme.com
-DTSTAMP:20261210T111745Z
+DTSTAMP:20261211T040158Z
 DTSTART;TZID=America/Chicago:20260826T133000
 DTEND;TZID=America/Chicago:20260826T143000
 SUMMARY:TPSC: Webinar – What does Texas’ New Sidewalk User Law Really M
@@ -96,7 +96,7 @@ X-CAM-ORG:tpsc
 END:VEVENT
 BEGIN:VEVENT
 UID:tpsc-webinar-20260915@calendars.changesaroundme.com
-DTSTAMP:20261210T111745Z
+DTSTAMP:20261211T040158Z
 DTSTART;VALUE=DATE:20260915
 SUMMARY:TPSC: Webinar – SafeAcross: A Plug-and-Play Pedestrian Safety Ini
  tiative​
@@ -109,7 +109,7 @@ X-CAM-ORG:tpsc
 END:VEVENT
 BEGIN:VEVENT
 UID:tpsc-webinar-20260917@calendars.changesaroundme.com
-DTSTAMP:20261210T111745Z
+DTSTAMP:20261211T040158Z
 DTSTART;VALUE=DATE:20260917
 SUMMARY:TPSC: Webinar – Understanding the Impact of Vehicle Design on Ped
  estrian Safety
@@ -122,7 +122,7 @@ X-CAM-ORG:tpsc
 END:VEVENT
 BEGIN:VEVENT
 UID:tpsc-coalition-meeting-20260929@calendars.changesaroundme.com
-DTSTAMP:20261210T111745Z
+DTSTAMP:20261211T040158Z
 DTSTART;TZID=America/Chicago:20260929T100000
 DTEND;TZID=America/Chicago:20260929T113000
 SUMMARY:TPSC: Coalition Meeting
@@ -138,22 +138,33 @@ DESCRIPTION:Virtual meeting (Microsoft Teams)\n\n—\n\nSummary Agenda\n\n1
  stein School of Planning and Public Policy\, Rutgers University)\n11:00 Co
  alition Activities for Upcoming Grant Year\n11:10 Update on Pedestrian Saf
  ety Task Force\n11:15 Stakeholder Updates\n\n—\n\nRecording: https://you
- tu.be/UdEc4V6iy2I\nNotes: https://www.texaspedsafety.org/wp-content/upload
- s/2026/09/9.29.26-TPSC-Meeting-Notes-1.pdf\nNotes: https://www.texaspedsaf
- ety.org/wp-content/uploads/2026/09/9.29.26-TPSC-Meeting-Notes.pdf
+ tu.be/UdEc4V6iy2I\nPresentation: https://www.texaspedsafety.org/wp-content
+ /uploads/2026/09/TPSC-Meeting-9.29.26.pdf\nNotes: https://www.texaspedsafe
+ ty.org/wp-content/uploads/2026/09/9.29.26-TPSC-Meeting-Notes-1.pdf
 CATEGORIES:regular
 X-CAM-ORG:tpsc
 END:VEVENT
 BEGIN:VEVENT
 UID:tpsc-coalition-meeting-20261210@calendars.changesaroundme.com
-DTSTAMP:20261210T111745Z
+DTSTAMP:20261211T040158Z
 DTSTART;TZID=America/Chicago:20261210T100000
 DTEND;TZID=America/Chicago:20261210T113000
 SUMMARY:TPSC: Coalition Meeting
-URL:https://www.texaspedsafety.org/pedestrian-safety-coalition-meeting-dece
- mber-10-2026-at-10a-m-1130a-m/
-DESCRIPTION:Virtual meeting (Microsoft Teams)\n\n—\n\nJoin (Teams): https
- ://teams.microsoft.com/meet/2349244298115967?p=Kjel32TbTa7pxEvwrv
+URL:https://www.texaspedsafety.org/december-2026-texas-pedestrian-safety-co
+ alition-meeting/
+DESCRIPTION:Virtual meeting (Microsoft Teams)\n\n—\n\nSummary Agenda\n\n1
+ 0:10 Discussion on Future Direction of Texas Pedestrian Safety Coalition\n
+ 10:20 2027 Legislative Session Update: Notable Traffic Safety Bills Filed\
+ n10:30 Characterizing Alcohol and Drug Positivity Among Pedestrians in Mot
+ or Vehicle-Pedestrian Collisions (Nishita Sinha\, Associate Research Scien
+ tist\, Texas A&M Transportation Institute)\n10:50 Identifying Texas Corrid
+ ors with the Greatest Opportunity for Safety Gains (Jay Blazek Crossley\, 
+ Executive Director\, Farm&City)\n11:10 Pedestrian Safety Task Force Update
+ \n11:20 Stakeholder Updates\n\n—\n\nJoin (Teams): https://teams.microsof
+ t.com/meet/2349244298115967?p=Kjel32TbTa7pxEvwrv\nRecording: https://youtu
+ .be/-EXaR5CK91Q\nPresentation: https://www.texaspedsafety.org/wp-content/u
+ ploads/2026/12/TPSC-Meeting-12.10.26.pdf\nNotes: https://www.texaspedsafet
+ y.org/wp-content/uploads/2026/12/12.10.26-TPSC-Meeting-Summary.pdf
 CATEGORIES:regular
 X-CAM-ORG:tpsc
 END:VEVENT

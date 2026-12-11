@@ -352,6 +352,19 @@
  },
  {
   "source": "campo",
+  "summary": "CAMPO: Technical Advisory Committee",
+  "start": "2027-05-24T14:00:00-05:00",
+  "end": "2027-05-24T16:00:00-05:00",
+  "location": "CAMPO Offices, 5330 Bluffstone Ln, Austin, TX 78759",
+  "url": "https://www.campotexas.org/event/technical-advisory-committee-112/",
+  "status": "CONFIRMED",
+  "kind": "regular",
+  "uid": "8182-1811167200-1811174400@www.campotexas.org",
+  "description": "",
+  "all_day": false
+ },
+ {
+  "source": "campo",
   "summary": "CAMPO: Transportation Policy Board",
   "start": "2027-06-14T14:00:00-05:00",
   "end": "2027-06-14T16:00:00-05:00",
@@ -360,6 +373,19 @@
   "status": "CONFIRMED",
   "kind": "regular",
   "uid": "8153-1812981600-1812988800@www.campotexas.org",
+  "description": "",
+  "all_day": false
+ },
+ {
+  "source": "campo",
+  "summary": "CAMPO: Technical Advisory Committee",
+  "start": "2027-06-28T14:00:00-05:00",
+  "end": "2027-06-28T16:00:00-05:00",
+  "location": "CAMPO Offices, 5330 Bluffstone Ln, Austin, TX 78759",
+  "url": "https://www.campotexas.org/event/technical-advisory-committee-113/",
+  "status": "CONFIRMED",
+  "kind": "regular",
+  "uid": "8184-1814191200-1814198400@www.campotexas.org",
   "description": "",
   "all_day": false
  },
@@ -378,6 +404,19 @@
  },
  {
   "source": "campo",
+  "summary": "CAMPO: Technical Advisory Committee",
+  "start": "2027-07-26T14:00:00-05:00",
+  "end": "2027-07-26T16:00:00-05:00",
+  "location": "CAMPO Offices, 5330 Bluffstone Ln, Austin, TX 78759",
+  "url": "https://www.campotexas.org/event/technical-advisory-committee-114/",
+  "status": "CONFIRMED",
+  "kind": "regular",
+  "uid": "8186-1816610400-1816617600@www.campotexas.org",
+  "description": "",
+  "all_day": false
+ },
+ {
+  "source": "campo",
   "summary": "CAMPO: Transportation Policy Board",
   "start": "2027-08-09T14:00:00-05:00",
   "end": "2027-08-09T16:00:00-05:00",
@@ -386,6 +425,19 @@
   "status": "CONFIRMED",
   "kind": "regular",
   "uid": "8157-1817820000-1817827200@www.campotexas.org",
+  "description": "",
+  "all_day": false
+ },
+ {
+  "source": "campo",
+  "summary": "CAMPO: Technical Advisory Committee",
+  "start": "2027-08-23T14:00:00-05:00",
+  "end": "2027-08-23T16:00:00-05:00",
+  "location": "CAMPO Offices, 5330 Bluffstone Ln, Austin, TX 78759",
+  "url": "https://www.campotexas.org/event/technical-advisory-committee-115/",
+  "status": "CONFIRMED",
+  "kind": "regular",
+  "uid": "8188-1819029600-1819036800@www.campotexas.org",
   "description": "",
   "all_day": false
  },
@@ -404,6 +456,19 @@
  },
  {
   "source": "campo",
+  "summary": "CAMPO: Technical Advisory Committee",
+  "start": "2027-09-27T14:00:00-05:00",
+  "end": "2027-09-27T16:00:00-05:00",
+  "location": "CAMPO Offices, 5330 Bluffstone Ln, Austin, TX 78759",
+  "url": "https://www.campotexas.org/event/technical-advisory-committee-116/",
+  "status": "CONFIRMED",
+  "kind": "regular",
+  "uid": "8190-1822053600-1822060800@www.campotexas.org",
+  "description": "",
+  "all_day": false
+ },
+ {
+  "source": "campo",
   "summary": "CAMPO: Transportation Policy Board",
   "start": "2027-10-04T14:00:00-05:00",
   "end": "2027-10-04T16:00:00-05:00",
@@ -412,6 +477,19 @@
   "status": "CONFIRMED",
   "kind": "regular",
   "uid": "8161-1822658400-1822665600@www.campotexas.org",
+  "description": "",
+  "all_day": false
+ },
+ {
+  "source": "campo",
+  "summary": "CAMPO: Technical Advisory Committee",
+  "start": "2027-10-25T14:00:00-05:00",
+  "end": "2027-10-25T16:00:00-05:00",
+  "location": "CAMPO Offices, 5330 Bluffstone Ln, Austin, TX 78759",
+  "url": "https://www.campotexas.org/event/technical-advisory-committee-117/",
+  "status": "CONFIRMED",
+  "kind": "regular",
+  "uid": "8192-1824472800-1824480000@www.campotexas.org",
   "description": "",
   "all_day": false
  },
@@ -430,6 +508,19 @@
  },
  {
   "source": "campo",
+  "summary": "CAMPO: Technical Advisory Committee",
+  "start": "2027-11-15T14:00:00-06:00",
+  "end": "2027-11-15T16:00:00-06:00",
+  "location": "CAMPO Offices, 5330 Bluffstone Ln, Austin, TX 78759",
+  "url": "https://www.campotexas.org/event/technical-advisory-committee-118/",
+  "status": "CONFIRMED",
+  "kind": "regular",
+  "uid": "8194-1826287200-1826294400@www.campotexas.org",
+  "description": "",
+  "all_day": false
+ },
+ {
+  "source": "campo",
   "summary": "CAMPO: Transportation Policy Board",
   "start": "2027-12-13T14:00:00-06:00",
   "end": "2027-12-13T16:00:00-06:00",
@@ -438,6 +529,19 @@
   "status": "CONFIRMED",
   "kind": "regular",
   "uid": "8165-1828706400-1828713600@www.campotexas.org",
+  "description": "",
+  "all_day": false
+ },
+ {
+  "source": "campo",
+  "summary": "CAMPO: Technical Advisory Committee",
+  "start": "2027-12-20T14:00:00-06:00",
+  "end": "2027-12-20T16:00:00-06:00",
+  "location": "CAMPO Offices, 5330 Bluffstone Ln, Austin, TX 78759",
+  "url": "https://www.campotexas.org/event/technical-advisory-committee-119/",
+  "status": "CONFIRMED",
+  "kind": "regular",
+  "uid": "8196-1829311200-1829318400@www.campotexas.org",
   "description": "",
   "all_day": false
  }
