@@ -27,6 +27,7 @@ but they publish the same <li> date list and their agendas still land on a
 from __future__ import annotations
 
 import io
+import json
 import pathlib
 import re
 from datetime import date, datetime, timedelta
@@ -1071,9 +1072,77 @@ def _selftest_annual() -> None:
     assert discover_annual_pdfs(page) == KNOWN_ANNUAL_PDFS
 
 
+SNAPSHOT = pathlib.Path(__file__).parent.parent / "data" / f"{SOURCE}.json"
+
+
+def last_known_council(snapshot: pathlib.Path, today: date) -> list[Event]:
+    """Upcoming council and committee meetings as Legistar last listed them.
+
+    Used only when Legistar cannot be reached. The build carries no upcoming
+    event forward by itself unless it is cancelled (a source revising a
+    meeting must win), so without this a Legistar outage would erase every
+    timed council meeting and its agenda from the feed, and the placeholders
+    from the annual calendar would take their place. Legistar's events are the ones
+    whose link points at legistar.com; boards and curated entries link
+    elsewhere and are fetched fresh as usual.
+    """
+    try:
+        rows = json.loads(snapshot.read_text())
+        events = [Event.from_json(d) for d in rows
+                  if "legistar.com" in (d.get("url") or "")]
+        return [e for e in events
+                if (e.start.date() if isinstance(e.start, datetime) else e.start) >= today]
+    except Exception:  # an unreadable snapshot must not sink the boards too
+        return []
+
+
+def _selftest_last_known_council() -> None:
+    """The 7 Dec 2026 outage: Legistar refused the build (403 on every
+    address) and the whole Austin calendar, boards included, stopped
+    updating for days. Only Legistar's own upcoming events may be reused."""
+    import tempfile
+    rows = [
+        {"source": "austin", "summary": "City Council", "start": "2026-12-17T10:00:00",
+         "url": "https://austintexas.legistar.com/MeetingDetail.aspx?LEGID=1"},
+        {"source": "austin", "summary": "City Council", "start": "2026-12-03T10:00:00",
+         "url": "https://austintexas.legistar.com/MeetingDetail.aspx?LEGID=2"},
+        {"source": "austin", "summary": "CoA: Design Commission", "start": "2026-12-14",
+         "url": "https://www.austintexas.gov/boards-commissions/meetings/22_1"},
+        {"source": "austin", "summary": "City Council: Mobility Committee",
+         "start": "2026-12-18", "status": "CANCELLED",
+         "url": "https://austintexas.legistar.com/MeetingDetail.aspx?LEGID=3"},
+    ]
+    with tempfile.TemporaryDirectory() as tmp:
+        path = pathlib.Path(tmp) / "austin.json"
+        path.write_text(json.dumps(rows))
+        kept = last_known_council(path, date(2026, 12, 10))
+        # Legistar's own upcoming rows only: timed or all-day, cancelled or not.
+        assert [e.start for e in kept] == [datetime(2026, 12, 17, 10, 0),
+                                           date(2026, 12, 18)], kept
+        assert kept[1].status == "CANCELLED"
+        assert last_known_council(path, date(2026, 12, 17)) == kept  # the day itself
+        assert last_known_council(pathlib.Path(tmp) / "missing.json", date(2026, 12, 10)) == []
+        for unreadable in ("not json", '{"a": 1}', '[{"url": "https://x.legistar.com/"}]',
+                           '[{"url": null, "summary": "x", "source": "austin"}]'):
+            path.write_text(unreadable)
+            assert last_known_council(path, date(2026, 12, 10)) == [], unreadable
+
+
 def fetch(session) -> list[Event]:
     _problems.clear()
-    council = COUNCIL.fetch(session)
+    try:
+        council = COUNCIL.fetch(session)
+    except Exception as exc:
+        # Legistar being down, or refusing the build, must not take the
+        # boards and the annual council calendar down with it: those come
+        # from austintexas.gov. Still reported, so the build stays red.
+        council = last_known_council(SNAPSHOT, datetime.now(CENTRAL).date())
+        print(f"[{SOURCE}] Legistar unreachable: reusing {len(council)} upcoming "
+              "council row(s) from the last snapshot")
+        # No count in the message: build.py keys its 20-hour network grace
+        # on the text before the exception, and that key has to stay the
+        # same from one build to the next.
+        _problems.append(f"austin: council calendar (Legistar) fetch failed ({exc})")
     try:
         records = fetch_annual(session)
         council = apply_budget_flags(council, records)
@@ -1111,8 +1180,6 @@ def fetch_offline() -> list[Event]:
     typical-time fallbacks, so the Meeting Details auto-extraction is
     exercised).
     """
-    import json
-
     # Item-fetch gate: the API's "Public Health Committee  " (trailing
     # spaces, 2 Sep 2026) must pass; corporations and older meetings must
     # not.
@@ -1140,6 +1207,7 @@ def fetch_offline() -> list[Event]:
         )
     )
     _selftest_annual()
+    _selftest_last_known_council()
     records = (parse_council_pdf(annual_fixture(2026).read_bytes())
                + parse_council_pdf(annual_fixture(2027).read_bytes()))
     council = apply_budget_flags(council, records)
