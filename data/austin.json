@@ -4637,21 +4637,21 @@
   "status": "CONFIRMED",
   "kind": "regular",
   "uid": "austin-design-commission-20261214@calendars.changesaroundme.com",
-  "description": "Summary Agenda\n\n1 working group update\n\n\u2014\n\nAgenda: https://services.austintexas.gov/edims/document.cfm?id=487072",
+  "description": "Typical start time from the board's regular schedule \u2014 confirm on the agenda posted at the event link (~a week ahead).",
   "all_day": false
  },
  {
   "source": "austin",
   "summary": "CoA: Austin Integrated Water Resource Planning Community Task Force (Special Called)",
-  "start": "2026-12-15T12:00:00",
-  "end": "2026-12-15T15:00:00",
+  "start": "2026-12-15",
+  "end": null,
   "location": "Noon",
   "url": "https://www.austintexas.gov/boards-commissions/meetings/132_1",
   "status": "CONFIRMED",
   "kind": "special",
   "uid": "austin-austin-integrated-water-resource-planning-community-task-force-20261215@calendars.changesaroundme.com",
-  "description": "Summary Agenda\n\n2 briefings:\n- Lower Colorado River and Highland Lakes water supply conditions. Briefing\n- Recommendations for large-volume water users pursuant to Resolution No. 20260723-087, including a formal process for tracking large-volume water users and developing future water conservation and oversight measures. Briefing by\n\n\u2014\n\nAgenda: https://services.austintexas.gov/edims/document.cfm?id=487129",
-  "all_day": false
+  "description": "All-day entry: this board's typical start time isn't configured yet; the agenda posts at the event link ~a week ahead.",
+  "all_day": true
  },
  {
   "source": "austin",
@@ -4669,14 +4669,14 @@
  {
   "source": "austin",
   "summary": "CoA: Planning Commission",
-  "start": "2026-12-15T17:00:00",
-  "end": "2026-12-15T20:00:00",
+  "start": "2026-12-15T18:00:00",
+  "end": "2026-12-15T21:00:00",
   "location": "City Hall, Council Chamber (, 301 W. 2nd St., Austin, TX 78701",
   "url": "https://www.austintexas.gov/boards-commissions/meetings/40_1",
   "status": "CONFIRMED",
   "kind": "regular",
   "uid": "austin-planning-commission-20261215@calendars.changesaroundme.com",
-  "description": "Summary Agenda\n\n1 case: 1 x Restrictive Covenant Termination\n\n4 permanent committee and 2 working group updates\n\n\u2014\n\nAgenda: https://services.austintexas.gov/edims/document.cfm?id=487164",
+  "description": "Typical start time from the board's regular schedule \u2014 confirm on the agenda posted at the event link (~a week ahead).",
   "all_day": false
  },
  {
