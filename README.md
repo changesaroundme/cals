@@ -60,6 +60,25 @@ pull request runs the offline build as a parser-regression check.
 doubles as a change history of the underlying schedules — you can see exactly
 when a meeting appeared, moved, or was cancelled.
 
+## Health and the relay
+
+A live build never fails because one source misbehaved. Each problem (a
+blocked site, zero events parsed, a count that halved, nothing scheduled
+ahead) is written to `data/health.json` with the time it was first seen,
+and the feed for that source keeps its last good data. The run only goes
+red when the build itself crashes. A scheduled Claude health check reads
+`data/health.json` and the recent runs of this repo and `web-archive`, opens
+a fix pull request when it can, and asks Ian only when it needs him.
+`CAM_STRICT=1` restores the old fail-on-any-problem behavior; the PR check
+(`--offline`) always fails on a problem.
+
+Since 7 Dec 2026 Legistar (Austin council, CapMetro) refuses GitHub's
+runners. Requests to `*.legistar.com` go through `cam-relay`, a Cloudflare
+Worker in `relay/` deployed by `.github/workflows/relay.yml`. It needs two
+repository secrets, `CLOUDFLARE_API_TOKEN` (the "Edit Cloudflare Workers"
+template) and `CLOUDFLARE_ACCOUNT_ID`; the relay's own key is derived from
+the token. Without them the build fetches directly, as before.
+
 ## How it works
 
 ```
@@ -87,7 +106,7 @@ Design notes worth keeping in mind:
   keep their feeds' own UIDs (those feeds are the system of record).
 - **Health checks over silence.** A source yielding zero events, shrinking
   more than half versus its last snapshot, or with nothing ahead for more
-  than 45 days turns the Actions run red (within the 45 days it is a
+  than 45 days is recorded as a problem in `data/health.json` (within the 45 days it is a
   warning: a publisher that has not posted its next meeting yet is not a
   fault; sporadic sources like the legislature are exempt from the
   emptiness alarms altogether — quiet stretches are normal) — but
