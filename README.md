@@ -79,6 +79,13 @@ repository secrets, `CLOUDFLARE_API_TOKEN` (the "Edit Cloudflare Workers"
 template) and `CLOUDFLARE_ACCOUNT_ID`; the relay's own key is derived from
 the token. Without them the build fetches directly, as before.
 
+The daily web archive (`changesaroundme/web-archive`) also runs from here,
+in `.github/workflows/archive.yml`: it captures the `archive: yes` pages of
+`sources.yaml`, stores them in R2 and commits `docs/captures.json`,
+`docs/archive.json` and `data/archive-health.json`. It needs the secrets
+`R2_ENDPOINT`, `R2_BUCKET`, `R2_ACCESS_KEY_ID` and `R2_SECRET_ACCESS_KEY`,
+and does nothing without them.
+
 ## How it works
 
 ```
