@@ -41,15 +41,15 @@
  {
   "source": "ctrma",
   "summary": "CTRMA: General Meeting of the Board of Directors",
-  "start": "2026-12-16T10:30:00",
-  "end": "2026-12-16T12:30:00",
+  "start": "2026-12-16",
+  "end": null,
   "location": "3300 N. IH 35, Suite 300, Austin, TX 78705",
   "url": "https://www.mobilityauthority.com/board-meetings/general-meeting-of-the-board-of-directors-13/",
   "status": "CONFIRMED",
   "kind": "regular",
-  "uid": "ctrma-general-meeting-of-the-board-of-directors-20261216T1030@calendars.changesaroundme.com",
+  "uid": "ctrma-general-meeting-of-the-board-of-directors-20261216@calendars.changesaroundme.com",
   "description": "",
-  "all_day": false
+  "all_day": true
  },
  {
   "source": "ctrma",
