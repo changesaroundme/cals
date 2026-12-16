@@ -573,6 +573,32 @@
  },
  {
   "source": "puc",
+  "summary": "PUC: Project 54233 comments close",
+  "start": "2027-01-22",
+  "end": null,
+  "location": "",
+  "url": "https://www.puc.texas.gov/agency/calendar/AppointmentDetail.aspx?ID=1859",
+  "status": "CONFIRMED",
+  "kind": "comment-window",
+  "uid": "puc-cal-1859-20270122@calendars.changesaroundme.com",
+  "description": "Comments are filed via the PUC Interchange: https://interchange.puc.texas.gov/filer\n\nProject filings: https://interchange.puc.texas.gov/search/filings/?UtilityType=A&ControlNumber=54233",
+  "all_day": true
+ },
+ {
+  "source": "puc",
+  "summary": "PUC: Project 60205 comments close",
+  "start": "2027-01-28",
+  "end": null,
+  "location": "",
+  "url": "https://www.puc.texas.gov/agency/calendar/AppointmentDetail.aspx?ID=1860",
+  "status": "CONFIRMED",
+  "kind": "comment-window",
+  "uid": "puc-cal-1860-20270128@calendars.changesaroundme.com",
+  "description": "Comments are filed via the PUC Interchange: https://interchange.puc.texas.gov/filer\n\nProject filings: https://interchange.puc.texas.gov/search/filings/?UtilityType=A&ControlNumber=60205",
+  "all_day": true
+ },
+ {
+  "source": "puc",
   "summary": "PUC: Open Meeting",
   "start": "2027-01-29",
   "end": null,
