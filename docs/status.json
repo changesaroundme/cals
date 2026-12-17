@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-16T20:17:43Z",
+ "generated": "2026-12-17T03:16:54Z",
  "sources": {
   "atp-community-advisory-committee": {
-   "checked": "2026-12-16T20:17:43Z",
+   "checked": "2026-12-17T03:16:54Z",
    "changed": "2026-12-15T16:49:41Z",
    "since": "2026-09-24T04:43:03Z",
    "hash": "sha256v3:8444ac7cd88c713dd7c4558d2cab2a5864e11bb02c4398e8913ecc0634447c5c"
@@ -14,19 +14,19 @@
    "hash": "sha256v3:f512ec7283f0537d08af45b8a084409c09935e472f88ea6dd0d3b275aeb738ff"
   },
   "atp-events-ical": {
-   "checked": "2026-12-16T20:17:43Z",
-   "changed": "2026-12-04T03:08:58Z",
+   "checked": "2026-12-17T03:16:54Z",
+   "changed": "2026-12-17T03:16:54Z",
    "since": "2026-09-24T04:43:03Z",
-   "hash": "sha256v3:974cc6c2254f4a1ac85e2f30ad73fac71a3929148c4308e8f5b553c19933b522"
+   "hash": "sha256v3:abff2a0c8228392c2dcb3524d11ad4541f1f8d407a23911fb1cea78423b78265"
   },
   "campo-events-ical": {
-   "checked": "2026-12-16T20:17:43Z",
+   "checked": "2026-12-17T03:16:54Z",
    "changed": "2026-12-15T08:40:02Z",
    "since": "2026-09-24T04:43:03Z",
    "hash": "sha256v3:a59566ca54bdbe396004c9c35d503078f98c17f8000376d8b35e317c15228c32"
   },
   "campo-meeting-agendas": {
-   "checked": "2026-12-16T20:17:43Z",
+   "checked": "2026-12-17T03:16:54Z",
    "changed": "2026-12-08T22:25:01Z",
    "since": "2026-09-24T04:43:03Z",
    "hash": "sha256v3:70c20967742d76c8f5f4d1516a7605f1d62263a9ba5380fe788f4418ac02bd04"
@@ -44,61 +44,61 @@
    "hash": "sha256v3:5f7f59a87d5950f10ba17097f8faa9a05ad9166ea7ca01432fcce8a27cbfd698"
   },
   "coa-airport-advisory-commission": {
-   "checked": "2026-12-16T20:17:43Z",
-   "changed": "2026-12-16T20:17:43Z",
+   "checked": "2026-12-17T03:16:54Z",
+   "changed": "2026-12-17T03:16:54Z",
    "since": "2026-09-24T04:43:03Z",
-   "hash": "sha256v3:7988cc1a1bec1bcaf234365a6de56d72197f851fe5a215001a187d51200d80af"
+   "hash": "sha256v3:21794a6c9dba0833f9a8d96ee9ed294d8e767cda3ccbf3d7b847c3c63842dbc3"
   },
   "coa-airport-advisory-commission-meetings": {
-   "checked": "2026-12-16T20:17:43Z",
-   "changed": "2026-12-16T20:17:43Z",
+   "checked": "2026-12-17T03:16:54Z",
+   "changed": "2026-12-17T03:16:54Z",
    "since": "2026-09-24T04:43:03Z",
-   "hash": "sha256v3:d10bf9810682083f296df1eba785cf66a93b773a714fe9556f8ee91740f9b1ee"
+   "hash": "sha256v3:c0ea4e45cd9bd374feba9936f5f997dbb9b7de03f85eec4ae392c133abe93ad2"
   },
   "coa-bicycle-advisory-council": {
-   "checked": "2026-12-16T20:17:43Z",
-   "changed": "2026-12-16T20:17:43Z",
+   "checked": "2026-12-17T03:16:54Z",
+   "changed": "2026-12-17T03:16:54Z",
    "since": "2026-09-24T04:43:03Z",
-   "hash": "sha256v3:b62c18c470e2c7cf42c1ded884edffab367b5316d51f86833daa80cada6a05b3"
+   "hash": "sha256v3:8951e20733e9f15fcb98c7ae2cb9b95d1804b3ee95a8945c76038e97e304aecf"
   },
   "coa-bicycle-advisory-council-meetings": {
-   "checked": "2026-12-16T20:17:43Z",
-   "changed": "2026-12-16T20:17:43Z",
+   "checked": "2026-12-17T03:16:54Z",
+   "changed": "2026-12-17T03:16:54Z",
    "since": "2026-09-24T04:43:03Z",
-   "hash": "sha256v3:b9fb80a3bbf90bd2a09abedf10c61d63ceb371db031b0cacd19a94984ddbc495"
+   "hash": "sha256v3:42c890b8f494812204cd606ddda14eb1183de875935b47a03ca385024dd81b64"
   },
   "coa-bond-oversight-commission": {
-   "checked": "2026-12-16T20:17:43Z",
-   "changed": "2026-12-16T20:17:43Z",
+   "checked": "2026-12-17T03:16:54Z",
+   "changed": "2026-12-17T03:16:54Z",
    "since": "2026-09-24T04:43:03Z",
-   "hash": "sha256v3:b8fd95dfaa82cbef7b0247649ba0776e261026709419a32f2378efc205959714"
+   "hash": "sha256v3:58f078686f2d06df596465eecdc40119ec6806dd89d169b358f3ae1b90ecacb8"
   },
   "coa-bond-oversight-commission-meetings": {
-   "checked": "2026-12-16T20:17:43Z",
-   "changed": "2026-12-16T20:17:43Z",
+   "checked": "2026-12-17T03:16:54Z",
+   "changed": "2026-12-17T03:16:54Z",
    "since": "2026-09-24T04:43:03Z",
-   "hash": "sha256v3:ee9eb858ae7057e530210d9b01ef7286eb1735769c92755fe6bcc6681818b80f"
+   "hash": "sha256v3:e5e737a00443e9117a4e6ac649971b940d076c28cd370205fc53e2dc0b0c3e27"
   },
   "coa-building-and-standards-commission": {
-   "checked": "2026-12-16T20:17:43Z",
-   "changed": "2026-12-16T20:17:43Z",
+   "checked": "2026-12-17T03:16:54Z",
+   "changed": "2026-12-17T03:16:54Z",
    "since": "2026-10-08T19:39:55Z",
-   "hash": "sha256v3:ed3200fb2274c0142b0c0649e9ffa5a18d14f46acf11b41503bc8c6447eeb986"
+   "hash": "sha256v3:fae9a24ba5d82c554ca1b30fcda94a1a627ce55a207ea99dbc13fe4c5a628fc4"
   },
   "coa-building-and-standards-commission-meetings": {
-   "checked": "2026-12-16T20:17:43Z",
-   "changed": "2026-12-16T20:17:43Z",
+   "checked": "2026-12-17T03:16:54Z",
+   "changed": "2026-12-17T03:16:54Z",
    "since": "2026-10-08T19:39:55Z",
-   "hash": "sha256v3:bc831de1587ab44090cad4e3725eeef9cac3e7e9e478df068933724861e9e630"
+   "hash": "sha256v3:8cd698fe90eaf440d637d03066658a6e48ccc1da287de49c82223d3ae352fb3c"
   },
   "coa-council-annual-schedule-pdf": {
-   "checked": "2026-12-16T20:17:43Z",
+   "checked": "2026-12-17T03:16:54Z",
    "changed": "2026-12-13T02:56:01Z",
    "since": "2026-09-24T04:43:03Z",
    "hash": "sha256v3:de166bb297295a4776fb4ada322fb51ec887cca136d9ad3aed49a2755d49fa3c"
   },
   "coa-council-annual-schedule-pdf-2027": {
-   "checked": "2026-12-16T20:17:43Z",
+   "checked": "2026-12-17T03:16:54Z",
    "changed": "2026-12-13T02:56:01Z",
    "since": "2026-11-19T04:23:14Z",
    "hash": "sha256v3:955381073552ccb44df32c5b2db6760f1cf38f24db5ef1f1303694d28a36ece3"
@@ -116,16 +116,16 @@
    "hash": "sha256v3:9292fac2ec17ac3ee69503f51d37c698bd46ef8000ba4510a23ea65b73c687d7"
   },
   "coa-council-meeting-information-center": {
-   "checked": "2026-12-16T20:17:43Z",
-   "changed": "2026-12-16T20:17:43Z",
+   "checked": "2026-12-17T03:16:54Z",
+   "changed": "2026-12-17T03:16:54Z",
    "since": "2026-11-19T04:23:14Z",
-   "hash": "sha256v3:3918d59de3b51241b90854c8a8c936a1616f50c4a60d82a53a4fd515dbb66ff9"
+   "hash": "sha256v3:d2de499b2cfb39e085a0485ecdfa5599f31d0ba104e4f20b54f0b22be16189c7"
   },
   "coa-design-commission": {
-   "checked": "2026-12-16T20:17:43Z",
-   "changed": "2026-12-16T05:02:22Z",
+   "checked": "2026-12-17T03:16:54Z",
+   "changed": "2026-12-17T03:16:54Z",
    "since": "2026-09-24T04:43:03Z",
-   "hash": "sha256v3:5ff58bf8a0b27d32ac20660943ab6f8b3854580015e92d4e3ee965ace29ed471"
+   "hash": "sha256v3:7ae46d07cc0c96b1935e251c5f6ef50f5cfb813988cde3f0d201b594ae7b120c"
   },
   "coa-design-commission-meetings": {
    "checked": "2026-12-14T10:46:42Z",
@@ -134,10 +134,10 @@
    "hash": "sha256v3:f3e6320ae1cebec547e0a4bb8e35294af24a05af52b9755914de30db3569ec1d"
   },
   "coa-electric-utility-commission": {
-   "checked": "2026-12-16T20:17:43Z",
-   "changed": "2026-12-16T05:02:22Z",
+   "checked": "2026-12-17T03:16:54Z",
+   "changed": "2026-12-17T03:16:54Z",
    "since": "2026-09-24T04:43:03Z",
-   "hash": "sha256v3:0f57fa9f7ce93fb42c06300c8294086af7a35a7254a46b79604f7ef5c7d468ee"
+   "hash": "sha256v3:afc6315e29b45ac4fcc95d4cbc2f0faada114eb7acfb18000aaa38f184582511"
   },
   "coa-electric-utility-commission-meetings": {
    "checked": "2026-11-09T21:26:59Z",
@@ -146,10 +146,10 @@
    "hash": "sha256v3:f8c5b52d883c54a8d30882567a38716fa8f289351001685eca7f0f5e37548b1b"
   },
   "coa-environmental-commission": {
-   "checked": "2026-12-16T20:17:43Z",
-   "changed": "2026-12-16T05:02:22Z",
+   "checked": "2026-12-17T03:16:54Z",
+   "changed": "2026-12-17T03:16:54Z",
    "since": "2026-09-24T04:43:03Z",
-   "hash": "sha256v3:6a434555212b69032ae35a6914f722b326644a0b7812f6d882c5b7605f6ce1b9"
+   "hash": "sha256v3:dad17292752a97db027dc6b83eb5324b36b1e01889f59c2b486ad49a5839bda1"
   },
   "coa-environmental-commission-meetings": {
    "checked": "2026-12-02T23:46:07Z",
@@ -158,10 +158,10 @@
    "hash": "sha256v3:c15a4ac839bc4b37fdb0e2c0554de61528f89c890e22097d9d25c0e9bcb80517"
   },
   "coa-historic-landmark-commission": {
-   "checked": "2026-12-16T20:17:43Z",
-   "changed": "2026-12-16T05:02:22Z",
+   "checked": "2026-12-17T03:16:54Z",
+   "changed": "2026-12-17T03:16:54Z",
    "since": "2026-09-24T04:43:03Z",
-   "hash": "sha256v3:621a41ed18b5c8cfa1d8e1d89b26df0b99e035d74ca21c5a7ce3a1b35e4867a1"
+   "hash": "sha256v3:8cbd5d97729c761fcedb61db6fcc2b6906675562ff75e286cb133c4c071d9183"
   },
   "coa-historic-landmark-commission-meetings": {
    "checked": "2026-12-02T23:46:07Z",
@@ -170,10 +170,10 @@
    "hash": "sha256v3:b172c2e032e2eb2ee5a9682861d6f680b3579daee2b4b772754946d92a8a45c3"
   },
   "coa-integrated-water-resource-planning-task-force": {
-   "checked": "2026-12-16T20:17:43Z",
-   "changed": "2026-12-16T05:02:22Z",
+   "checked": "2026-12-17T03:16:54Z",
+   "changed": "2026-12-17T03:16:54Z",
    "since": "2026-09-24T04:43:03Z",
-   "hash": "sha256v3:948e21355ac41e0f7b52ee1969e757729a473f6e89850a37f19b4bf1c78a4d3f"
+   "hash": "sha256v3:2a7bd63542e2eeaa993ae59e4a217870d6ed0c011b62a373e8de0215a3ee0448"
   },
   "coa-integrated-water-resource-planning-task-force-meetings": {
    "checked": "2026-12-15T16:49:41Z",
@@ -182,22 +182,22 @@
    "hash": "sha256v3:4150cd012f2503fa68d4b4cef7c780fe84b9ebdc8e0669bc6ae3fee74a399c12"
   },
   "coa-pedestrian-advisory-council": {
-   "checked": "2026-12-16T20:17:43Z",
-   "changed": "2026-12-16T20:17:43Z",
+   "checked": "2026-12-17T03:16:54Z",
+   "changed": "2026-12-17T03:16:54Z",
    "since": "2026-09-24T04:43:03Z",
-   "hash": "sha256v3:7dd5081475eefe915c63a63c3f57435b2fc8055f5072fef31576ec8782b3f953"
+   "hash": "sha256v3:5a266c85bbc48edb20d2bbfe381719cbbaf094b6dfa4dde292be37555d9a83a9"
   },
   "coa-pedestrian-advisory-council-meetings": {
-   "checked": "2026-12-16T20:17:43Z",
-   "changed": "2026-12-16T20:17:43Z",
+   "checked": "2026-12-17T03:16:54Z",
+   "changed": "2026-12-17T03:16:54Z",
    "since": "2026-09-24T04:43:03Z",
-   "hash": "sha256v3:7a18c3a823ae5225b7c3ba60c73c799b13ce05516d561e169873f0bf9f3b1dad"
+   "hash": "sha256v3:1db1f061f9fbc6a1732d2801731a32537963f3bab96ae3ea054e228b3de5271a"
   },
   "coa-planning-commission": {
-   "checked": "2026-12-16T20:17:43Z",
-   "changed": "2026-12-16T05:02:22Z",
+   "checked": "2026-12-17T03:16:54Z",
+   "changed": "2026-12-17T03:16:54Z",
    "since": "2026-09-24T04:43:03Z",
-   "hash": "sha256v3:e9a723a9b4c950f014ad733cf8a3da275b0b617471d0825abf572b4b6a371791"
+   "hash": "sha256v3:2a22b0d79dadbc5f069bd24f0cd979e8a901e32a891da929575db5c2be0fa4c0"
   },
   "coa-planning-commission-meetings": {
    "checked": "2026-12-15T16:49:41Z",
@@ -206,10 +206,10 @@
    "hash": "sha256v3:47724a8149b7108f87be6380541235edd2eb53d705db163f2288caba22b0e834"
   },
   "coa-small-area-planning-joint-committee": {
-   "checked": "2026-12-16T20:17:43Z",
-   "changed": "2026-12-16T05:02:22Z",
+   "checked": "2026-12-17T03:16:54Z",
+   "changed": "2026-12-17T03:16:54Z",
    "since": "2026-09-24T04:43:03Z",
-   "hash": "sha256v3:669a55bb334ca5f2cfc2c380ecd4d0fcb5e3ac17485860b0809e3d54755a2a14"
+   "hash": "sha256v3:3e671ba2a37c9bccc3ee458334c18d90db00469fad38c928b83c3c0d88984db1"
   },
   "coa-small-area-planning-joint-committee-meetings": {
    "checked": "2026-11-04T18:39:10Z",
@@ -218,10 +218,10 @@
    "hash": "sha256v3:0296aa3920d69480a1ad64f91c22b59c79aabfe316db0239cfbf6618eef3eac0"
   },
   "coa-urban-transportation-commission": {
-   "checked": "2026-12-16T20:17:43Z",
-   "changed": "2026-12-16T05:02:22Z",
+   "checked": "2026-12-17T03:16:54Z",
+   "changed": "2026-12-17T03:16:54Z",
    "since": "2026-09-24T04:43:03Z",
-   "hash": "sha256v3:76b52e3ca6b56c8e89455777c0eea9191aba419e57cc2a629f29e398238f380a"
+   "hash": "sha256v3:749eeef8c25fae76bf1fc77286bba703fd416d3d31b60083d6c777ce821348df"
   },
   "coa-urban-transportation-commission-meetings": {
    "checked": "2026-12-01T11:52:50Z",
@@ -230,10 +230,10 @@
    "hash": "sha256v3:cd2e37ffb57670ffbe604d79e12538afe55c0e369956871d1f48e17789779996"
   },
   "coa-water-and-wastewater-commission": {
-   "checked": "2026-12-16T20:17:43Z",
-   "changed": "2026-12-16T05:02:22Z",
+   "checked": "2026-12-17T03:16:54Z",
+   "changed": "2026-12-17T03:16:54Z",
    "since": "2026-09-24T04:43:03Z",
-   "hash": "sha256v3:942a02fdf76a0f98bede9db32aec32f764d6fb2b3c0ab5a37a31b81d560818f6"
+   "hash": "sha256v3:3f52f98e729a5285ebb5443cf1cca3753a8740666bb9a858aaa1b2c8782e5468"
   },
   "coa-water-and-wastewater-commission-meetings": {
    "checked": "2026-11-10T18:40:32Z",
@@ -242,109 +242,109 @@
    "hash": "sha256v3:423c5e9862ede0bb36ae98ab75592f1df400d062ab53a749611e53c173701032"
   },
   "ctrma-board-upcoming": {
-   "checked": "2026-12-16T20:17:43Z",
-   "changed": "2026-12-16T05:02:22Z",
+   "checked": "2026-12-17T03:16:54Z",
+   "changed": "2026-12-17T03:16:54Z",
    "since": "2026-09-24T04:43:03Z",
-   "hash": "sha256v3:ef54086071d21d658586d8d052efbc7b5936d5b8aabf822b5f1c53e1b340d8be"
+   "hash": "sha256v3:7e7b4d5fcff76c15b8e519244180c31594531a8dbf43aa904aa4f5118e629aa4"
   },
   "ercot-board-ical": {
-   "checked": "2026-12-16T20:17:43Z",
+   "checked": "2026-12-17T03:16:54Z",
    "changed": "2026-12-09T07:41:44Z",
    "since": "2026-09-26T21:43:34Z",
    "hash": "sha256v3:c788830b48e492d6dfce612e20b2f7979aace9a31c81b2eb6926849f13a9ba92"
   },
   "ercot-llwg-ical": {
-   "checked": "2026-12-16T20:17:43Z",
+   "checked": "2026-12-17T03:16:54Z",
    "changed": "2026-12-01T00:05:04Z",
    "since": "2026-09-26T21:43:34Z",
    "hash": "sha256v3:60f0b425a5a1cb3d9e9a2206f646ec8eab9e161f36ce806e7b8fbf7e8397a6fe"
   },
   "lcra-board-schedule": {
-   "checked": "2026-12-16T20:17:43Z",
+   "checked": "2026-12-17T03:16:54Z",
    "changed": "2026-12-02T09:01:23Z",
    "since": "2026-09-24T04:43:03Z",
    "hash": "sha256v3:7a9390b748c913a0a0ecae342836f6cf136578efe8a146446f80a143bc318d0d"
   },
   "lcra-water-public-comment": {
-   "checked": "2026-12-16T20:17:43Z",
+   "checked": "2026-12-17T03:16:54Z",
    "changed": "2026-12-16T20:17:43Z",
    "since": "2026-09-24T04:43:03Z",
    "hash": "sha256v3:666864a78dbc377155ebc623c4ff93952be79e3b2ce0f731d0cc0098c4db0dff"
   },
   "legislature-house-meetings-upcoming": {
-   "checked": "2026-12-16T20:17:43Z",
+   "checked": "2026-12-17T03:16:54Z",
    "changed": "2026-11-09T21:26:59Z",
    "since": "2026-09-24T04:43:03Z",
    "hash": "sha256v3:2f50f350a4fe45c0d9602bae20895a3c31a47f54bb30be9d8313dfb1ba1a6a40"
   },
   "legislature-senate-events": {
-   "checked": "2026-12-16T20:17:43Z",
-   "changed": "2026-12-16T05:02:22Z",
+   "checked": "2026-12-17T03:16:54Z",
+   "changed": "2026-12-17T03:16:54Z",
    "since": "2026-09-24T04:43:03Z",
-   "hash": "sha256v3:7c3884fb98982f287dfbf524a2714205d33fe2a3e693a060bf00316e77da3fbc"
+   "hash": "sha256v3:e74d8247a393327ad47b22932a98cdefcabb13d6a7afdda2fba10bdec7428bcc"
   },
   "puc-broadcasts": {
-   "checked": "2026-12-16T20:17:43Z",
+   "checked": "2026-12-17T03:16:54Z",
    "changed": "2026-12-16T20:17:43Z",
    "since": "2026-09-24T04:43:03Z",
    "hash": "sha256v3:b46d881994310d543752ba5e18fb5882cf847899628a8df285023b91b90de4d7"
   },
   "puc-calendar-rss": {
-   "checked": "2026-12-16T20:17:43Z",
+   "checked": "2026-12-17T03:16:54Z",
    "changed": "2026-12-16T05:02:22Z",
    "since": "2026-09-24T04:43:03Z",
    "hash": "sha256v3:3e4fcb527ffe2eb6ca303d0398d733d4a8ca3ecbb9eb20a980b2de35477a95ba"
   },
   "sos-open-meetings": {
-   "checked": "2026-12-16T20:17:43Z",
+   "checked": "2026-12-17T03:16:54Z",
    "changed": "2026-12-16T10:12:26Z",
    "since": "2026-09-24T04:43:03Z",
    "hash": "sha256v3:a750ae95eb82d52079a2a8c5e3e4719a32924bc4a2c5471ff136360c25197825"
   },
   "tpsc-wp-pages": {
-   "checked": "2026-12-16T20:17:43Z",
+   "checked": "2026-12-17T03:16:54Z",
    "changed": "2026-12-11T04:01:58Z",
    "since": "2026-09-24T04:43:03Z",
    "hash": "sha256v3:f9e759619068749ea16f0fea8b376b526375804072980ac942295e429469b34b"
   },
   "tpsc-wp-posts": {
-   "checked": "2026-12-16T20:17:43Z",
+   "checked": "2026-12-17T03:16:54Z",
    "changed": "2026-12-12T04:12:36Z",
    "since": "2026-09-24T04:43:03Z",
    "hash": "sha256v3:8de74c89f153e6141f252dbfab0feebcc649d628d8cdda5c0584d8218d16b871"
   },
   "trailcons-engagement-events": {
-   "checked": "2026-12-16T20:17:43Z",
-   "changed": "2026-12-16T05:02:22Z",
+   "checked": "2026-12-17T03:16:54Z",
+   "changed": "2026-12-17T03:16:54Z",
    "since": "2026-10-02T13:19:58Z",
-   "hash": "sha256v3:46d4fdcd91cc4625fa0ba3bd17f51379ab824100746a51ff7100d28404a96509"
+   "hash": "sha256v3:9887945d228b1dbaa093863249a19ab040d7c2c12ee450ca91465d5ec66c1687"
   },
   "ttc-meeting-dates": {
-   "checked": "2026-12-16T20:17:43Z",
+   "checked": "2026-12-17T03:16:54Z",
    "changed": "2026-12-15T08:40:02Z",
    "since": "2026-09-24T04:43:03Z",
    "hash": "sha256v3:9fd117bd119cb987923561197e7620173a265f9b00a5393aafcfaafdd146e9b2"
   },
   "txdot-bpac": {
-   "checked": "2026-12-16T20:17:43Z",
+   "checked": "2026-12-17T03:16:54Z",
    "changed": "2026-12-15T08:40:02Z",
    "since": "2026-09-24T04:43:03Z",
    "hash": "sha256v3:6ec7f059e061f722581ab92fa8d9d581181951bc5ae0e6592c9c5b304f7caa39"
   },
   "txdot-hearings-meetings": {
-   "checked": "2026-12-16T20:17:43Z",
-   "changed": "2026-12-16T20:17:43Z",
+   "checked": "2026-12-17T03:16:54Z",
+   "changed": "2026-12-17T03:16:54Z",
    "since": "2026-09-24T04:43:03Z",
-   "hash": "sha256v3:f63110191de46bcb16a4a20863acd0069e14f6e8e7d780435c34f4afc3ede842"
+   "hash": "sha256v3:60ccb7a5912adccfb1ac371a15be4b14fd1a85827344709cfa6237081189db11"
   },
   "txdot-ptac": {
-   "checked": "2026-12-16T20:17:43Z",
+   "checked": "2026-12-17T03:16:54Z",
    "changed": "2026-12-15T08:40:02Z",
    "since": "2026-09-24T04:43:03Z",
    "hash": "sha256v3:afe8883456a01330b53caf3af10b5964fa7b69cedeaf3ae5eb8430f89f4dee8b"
   },
   "txdot-utp-public-involvement": {
-   "checked": "2026-12-16T20:17:43Z",
+   "checked": "2026-12-17T03:16:54Z",
    "changed": "2026-12-15T08:40:02Z",
    "since": "2026-09-24T04:43:03Z",
    "hash": "sha256v3:2eeb6e1b43b75423d25d6183808642cf9f23223272e0c68ca579255872fcc0a6"
