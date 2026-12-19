@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:lcra-board-committee-meetings-20260127@calendars.changesaroundme.com
-DTSTAMP:20261219T021504Z
+DTSTAMP:20261219T155435Z
 DTSTART;VALUE=DATE:20260127
 SUMMARY:LCRA: Board & Committee Meetings
 LOCATION:Board Room\, Hancock Building\, 3700 Lake Austin Blvd\, Austin\, T
@@ -42,7 +42,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:lcra-transmission-services-corp-board-20260127@calendars.changesaroundm
  e.com
-DTSTAMP:20261219T021504Z
+DTSTAMP:20261219T155435Z
 DTSTART;VALUE=DATE:20260127
 SUMMARY:LCRA: Transmission Services Corp. Board
 LOCATION:Board Room\, Hancock Building\, 3700 Lake Austin Blvd\, Austin\, T
@@ -56,7 +56,7 @@ X-CAM-ORG:lcra
 END:VEVENT
 BEGIN:VEVENT
 UID:lcra-board-committee-meetings-20260217@calendars.changesaroundme.com
-DTSTAMP:20261219T021504Z
+DTSTAMP:20261219T155435Z
 DTSTART;VALUE=DATE:20260217
 SUMMARY:LCRA: Board & Committee Meetings
 LOCATION:Board Room\, Hancock Building\, 3700 Lake Austin Blvd\, Austin\, T
@@ -71,7 +71,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:lcra-transmission-services-corp-board-20260217@calendars.changesaroundm
  e.com
-DTSTAMP:20261219T021504Z
+DTSTAMP:20261219T155435Z
 DTSTART;VALUE=DATE:20260217
 SUMMARY:LCRA: Transmission Services Corp. Board
 LOCATION:Board Room\, Hancock Building\, 3700 Lake Austin Blvd\, Austin\, T
@@ -85,7 +85,7 @@ X-CAM-ORG:lcra
 END:VEVENT
 BEGIN:VEVENT
 UID:lcra-board-committee-meetings-20260324@calendars.changesaroundme.com
-DTSTAMP:20261219T021504Z
+DTSTAMP:20261219T155435Z
 DTSTART;VALUE=DATE:20260324
 SUMMARY:LCRA: Board & Committee Meetings
 LOCATION:TBD\, TX
@@ -99,7 +99,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:lcra-transmission-services-corp-board-20260324@calendars.changesaroundm
  e.com
-DTSTAMP:20261219T021504Z
+DTSTAMP:20261219T155435Z
 DTSTART;VALUE=DATE:20260324
 SUMMARY:LCRA: Transmission Services Corp. Board
 LOCATION:TBD\, TX
@@ -112,7 +112,7 @@ X-CAM-ORG:lcra
 END:VEVENT
 BEGIN:VEVENT
 UID:lcra-board-committee-meetings-20260420@calendars.changesaroundme.com
-DTSTAMP:20261219T021504Z
+DTSTAMP:20261219T155435Z
 DTSTART;VALUE=DATE:20260420
 SUMMARY:LCRA: Board & Committee Meetings
 LOCATION:Board Room\, Hancock Building\, 3700 Lake Austin Blvd\, Austin\, T
@@ -127,7 +127,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:lcra-transmission-services-corp-board-20260420@calendars.changesaroundm
  e.com
-DTSTAMP:20261219T021504Z
+DTSTAMP:20261219T155435Z
 DTSTART;VALUE=DATE:20260420
 SUMMARY:LCRA: Transmission Services Corp. Board
 LOCATION:Board Room\, Hancock Building\, 3700 Lake Austin Blvd\, Austin\, T
@@ -141,7 +141,7 @@ X-CAM-ORG:lcra
 END:VEVENT
 BEGIN:VEVENT
 UID:lcra-board-committees-20260518@calendars.changesaroundme.com
-DTSTAMP:20261219T021504Z
+DTSTAMP:20261219T155435Z
 DTSTART;VALUE=DATE:20260518
 SUMMARY:LCRA: Board Committees
 LOCATION:Board Room\, Hancock Building\, 3700 Lake Austin Blvd\, Austin\, T
@@ -155,7 +155,7 @@ X-CAM-ORG:lcra
 END:VEVENT
 BEGIN:VEVENT
 UID:lcra-board-of-directors-20260519@calendars.changesaroundme.com
-DTSTAMP:20261219T021504Z
+DTSTAMP:20261219T155435Z
 DTSTART;VALUE=DATE:20260519
 SUMMARY:LCRA: Board of Directors
 LOCATION:Board Room\, Hancock Building\, 3700 Lake Austin Blvd\, Austin\, T
@@ -170,7 +170,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:lcra-transmission-services-corp-board-20260519@calendars.changesaroundm
  e.com
-DTSTAMP:20261219T021504Z
+DTSTAMP:20261219T155435Z
 DTSTART;VALUE=DATE:20260519
 SUMMARY:LCRA: Transmission Services Corp. Board
 LOCATION:Board Room\, Hancock Building\, 3700 Lake Austin Blvd\, Austin\, T
@@ -184,7 +184,7 @@ X-CAM-ORG:lcra
 END:VEVENT
 BEGIN:VEVENT
 UID:lcra-board-committee-meetings-20260616@calendars.changesaroundme.com
-DTSTAMP:20261219T021504Z
+DTSTAMP:20261219T155435Z
 DTSTART;VALUE=DATE:20260616
 SUMMARY:LCRA: Board & Committee Meetings
 LOCATION:Board Room\, Hancock Building\, 3700 Lake Austin Blvd\, Austin\, T
@@ -199,7 +199,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:lcra-transmission-services-corp-board-20260616@calendars.changesaroundm
  e.com
-DTSTAMP:20261219T021504Z
+DTSTAMP:20261219T155435Z
 DTSTART;VALUE=DATE:20260616
 SUMMARY:LCRA: Transmission Services Corp. Board
 LOCATION:Board Room\, Hancock Building\, 3700 Lake Austin Blvd\, Austin\, T
@@ -213,7 +213,7 @@ X-CAM-ORG:lcra
 END:VEVENT
 BEGIN:VEVENT
 UID:lcra-board-committee-meetings-20260818@calendars.changesaroundme.com
-DTSTAMP:20261219T021504Z
+DTSTAMP:20261219T155435Z
 DTSTART;VALUE=DATE:20260818
 SUMMARY:LCRA: Board & Committee Meetings
 LOCATION:Board Room\, Hancock Building\, 3700 Lake Austin Blvd\, Austin\, T
@@ -228,7 +228,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:lcra-transmission-services-corp-board-20260818@calendars.changesaroundm
  e.com
-DTSTAMP:20261219T021504Z
+DTSTAMP:20261219T155435Z
 DTSTART;VALUE=DATE:20260818
 SUMMARY:LCRA: Transmission Services Corp. Board
 LOCATION:Board Room\, Hancock Building\, 3700 Lake Austin Blvd\, Austin\, T
@@ -242,7 +242,7 @@ X-CAM-ORG:lcra
 END:VEVENT
 BEGIN:VEVENT
 UID:lcra-board-committee-meetings-20260819@calendars.changesaroundme.com
-DTSTAMP:20261219T021504Z
+DTSTAMP:20261219T155435Z
 DTSTART;TZID=America/Chicago:20260819T090000
 DTEND;TZID=America/Chicago:20260819T120000
 SUMMARY:LCRA: Board & Committee Meetings
@@ -268,7 +268,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:lcra-transmission-services-corp-board-20260819@calendars.changesaroundm
  e.com
-DTSTAMP:20261219T021504Z
+DTSTAMP:20261219T155435Z
 DTSTART;TZID=America/Chicago:20260819T120000
 DTEND;TZID=America/Chicago:20260819T150000
 SUMMARY:LCRA: Transmission Services Corp. Board
@@ -285,7 +285,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:lcra-water-rules-public-comments-close-20260901@calendars.changesaround
  me.com
-DTSTAMP:20261219T021504Z
+DTSTAMP:20261219T155435Z
 DTSTART;VALUE=DATE:20260901
 SUMMARY:LCRA: Water rules public comments close
 URL:https://www.lcra.org/water/water-related-rules-and-regulations-for-publ
@@ -304,7 +304,7 @@ X-CAM-ORG:lcra
 END:VEVENT
 BEGIN:VEVENT
 UID:lcra-board-committee-meetings-20260922@calendars.changesaroundme.com
-DTSTAMP:20261219T021504Z
+DTSTAMP:20261219T155435Z
 DTSTART;VALUE=DATE:20260922
 SUMMARY:LCRA: Board & Committee Meetings
 LOCATION:TBD\, TX
@@ -318,7 +318,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:lcra-transmission-services-corp-board-20260922@calendars.changesaroundm
  e.com
-DTSTAMP:20261219T021504Z
+DTSTAMP:20261219T155435Z
 DTSTART;VALUE=DATE:20260922
 SUMMARY:LCRA: Transmission Services Corp. Board
 LOCATION:TBD\, TX
@@ -331,7 +331,7 @@ X-CAM-ORG:lcra
 END:VEVENT
 BEGIN:VEVENT
 UID:lcra-board-committee-meetings-20260923@calendars.changesaroundme.com
-DTSTAMP:20261219T021504Z
+DTSTAMP:20261219T155435Z
 DTSTART;VALUE=DATE:20260923
 SUMMARY:LCRA: Board & Committee Meetings
 LOCATION:Board Room\, Hancock Building\, 3700 Lake Austin Blvd\, Austin\, T
@@ -346,7 +346,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:lcra-transmission-services-corp-board-20260923@calendars.changesaroundm
  e.com
-DTSTAMP:20261219T021504Z
+DTSTAMP:20261219T155435Z
 DTSTART;VALUE=DATE:20260923
 SUMMARY:LCRA: Transmission Services Corp. Board
 LOCATION:Board Room\, Hancock Building\, 3700 Lake Austin Blvd\, Austin\, T
@@ -360,7 +360,7 @@ X-CAM-ORG:lcra
 END:VEVENT
 BEGIN:VEVENT
 UID:lcra-board-committee-meetings-20261020@calendars.changesaroundme.com
-DTSTAMP:20261219T021504Z
+DTSTAMP:20261219T155435Z
 DTSTART;VALUE=DATE:20261020
 SUMMARY:LCRA: Board & Committee Meetings
 LOCATION:Board Room\, Hancock Building\, 3700 Lake Austin Blvd\, Austin\, T
@@ -375,7 +375,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:lcra-transmission-services-corp-board-20261020@calendars.changesaroundm
  e.com
-DTSTAMP:20261219T021504Z
+DTSTAMP:20261219T155435Z
 DTSTART;VALUE=DATE:20261020
 SUMMARY:LCRA: Transmission Services Corp. Board
 LOCATION:Board Room\, Hancock Building\, 3700 Lake Austin Blvd\, Austin\, T
@@ -389,7 +389,7 @@ X-CAM-ORG:lcra
 END:VEVENT
 BEGIN:VEVENT
 UID:lcra-board-committee-meetings-20261109@calendars.changesaroundme.com
-DTSTAMP:20261219T021504Z
+DTSTAMP:20261219T155435Z
 DTSTART;VALUE=DATE:20261109
 SUMMARY:LCRA: Board & Committee Meetings
 LOCATION:Board Room\, Hancock Building\, 3700 Lake Austin Blvd\, Austin\, T
@@ -404,7 +404,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:lcra-transmission-services-corp-board-20261109@calendars.changesaroundm
  e.com
-DTSTAMP:20261219T021504Z
+DTSTAMP:20261219T155435Z
 DTSTART;VALUE=DATE:20261109
 SUMMARY:LCRA: Transmission Services Corp. Board
 LOCATION:Board Room\, Hancock Building\, 3700 Lake Austin Blvd\, Austin\, T
@@ -418,7 +418,7 @@ X-CAM-ORG:lcra
 END:VEVENT
 BEGIN:VEVENT
 UID:lcra-board-committee-meetings-20261214@calendars.changesaroundme.com
-DTSTAMP:20261219T021504Z
+DTSTAMP:20261219T155435Z
 DTSTART;VALUE=DATE:20261214
 SUMMARY:LCRA: Board & Committee Meetings
 LOCATION:Board Room\, Hancock Building\, 3700 Lake Austin Blvd\, Austin\, T
@@ -433,7 +433,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:lcra-transmission-services-corp-board-20261214@calendars.changesaroundm
  e.com
-DTSTAMP:20261219T021504Z
+DTSTAMP:20261219T155435Z
 DTSTART;VALUE=DATE:20261214
 SUMMARY:LCRA: Transmission Services Corp. Board
 LOCATION:Board Room\, Hancock Building\, 3700 Lake Austin Blvd\, Austin\, T
@@ -447,7 +447,7 @@ X-CAM-ORG:lcra
 END:VEVENT
 BEGIN:VEVENT
 UID:lcra-board-committee-meetings-20261215@calendars.changesaroundme.com
-DTSTAMP:20261219T021504Z
+DTSTAMP:20261219T155435Z
 DTSTART;VALUE=DATE:20261215
 SUMMARY:LCRA: Board & Committee Meetings
 LOCATION:Board Room\, Hancock Building\, 3700 Lake Austin Blvd\, Austin\, T
@@ -462,7 +462,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:lcra-transmission-services-corp-board-20261215@calendars.changesaroundm
  e.com
-DTSTAMP:20261219T021504Z
+DTSTAMP:20261219T155435Z
 DTSTART;VALUE=DATE:20261215
 SUMMARY:LCRA: Transmission Services Corp. Board
 LOCATION:Board Room\, Hancock Building\, 3700 Lake Austin Blvd\, Austin\, T
