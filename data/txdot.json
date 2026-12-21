@@ -139,7 +139,7 @@
   "status": "CONFIRMED",
   "kind": "regular",
   "uid": "txdot-texas-transportation-commission-20261120T1000@calendars.changesaroundme.com",
-  "description": "Agenda: https://www.txdot.gov/content/dam/docs/commission/2026/1120/agenda.pdf\nVideo: https://txdot.new.swagit.com/videos/410549",
+  "description": "Agenda: https://www.txdot.gov/content/dam/docs/commission/2026/1120/agenda.pdf\nVideo: https://txdot.new.swagit.com/videos/410549\nMinutes: https://www.txdot.gov/content/dam/docs/commission/2026/1120/minutes.pdf",
   "all_day": false
  },
  {
@@ -152,7 +152,7 @@
   "status": "CONFIRMED",
   "kind": "regular",
   "uid": "txdot-texas-transportation-commission-20261216T1000@calendars.changesaroundme.com",
-  "description": "Agenda: https://www.txdot.gov/content/dam/docs/commission/2026/1216/agenda.pdf",
+  "description": "Agenda: https://www.txdot.gov/content/dam/docs/commission/2026/1216/agenda.pdf\nVideo: https://txdot.new.swagit.com/videos/412888",
   "all_day": false
  }
 ]

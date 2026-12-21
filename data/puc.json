@@ -560,6 +560,19 @@
  },
  {
   "source": "puc",
+  "summary": "PUC: Open Meeting",
+  "start": "2027-01-15T09:30:00",
+  "end": "2027-01-15T17:00:00",
+  "location": "Commissioners' Hearing Room 7-100, William B. Travis Building, 1701 N. Congress Ave., Austin, TX 78701",
+  "url": "https://www.puc.texas.gov/agency/calendar/AppointmentDetail.aspx?ID=1861",
+  "status": "CONFIRMED",
+  "kind": "regular",
+  "uid": "puc-cal-1861-20270115@calendars.changesaroundme.com",
+  "description": "Watch live or archived: https://www.puc.texas.gov/agency/calendar/broadcasts/",
+  "all_day": false
+ },
+ {
+  "source": "puc",
   "summary": "PUC: Office Closed",
   "start": "2027-01-18T00:00:00",
   "end": "2027-01-19T00:00:00",
@@ -600,15 +613,15 @@
  {
   "source": "puc",
   "summary": "PUC: Open Meeting",
-  "start": "2027-01-29T09:30:00",
-  "end": "2027-01-29T17:00:00",
+  "start": "2027-01-29",
+  "end": null,
   "location": "Commissioners' Hearing Room 7-100, William B. Travis Building, 1701 N. Congress Ave., Austin, TX 78701",
   "url": "https://www.puc.texas.gov/agency/calendar/AppointmentDetail.aspx?ID=1811",
   "status": "CONFIRMED",
   "kind": "regular",
   "uid": "puc-cal-1811-20270129@calendars.changesaroundme.com",
   "description": "Watch live or archived: http://www.adminmonitor.com/tx/puct/open_meeting/20270129/",
-  "all_day": false
+  "all_day": true
  },
  {
   "source": "puc",
