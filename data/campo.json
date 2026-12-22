@@ -248,6 +248,19 @@
  },
  {
   "source": "campo",
+  "summary": "CAMPO: Hunter Road Trail Connectivity and Development Study",
+  "start": "2027-01-14T16:00:00-06:00",
+  "end": "2027-01-14T19:00:00-06:00",
+  "location": "San Marcos Public Library, 625 E. Hopkins Street, San Marcos, TX, 78666, United States",
+  "url": "https://www.campotexas.org/event/hunter-road-trail-connectivity-and-development-study/",
+  "status": "CONFIRMED",
+  "kind": "regular",
+  "uid": "8330-1799942400-1799953200@www.campotexas.org",
+  "description": "",
+  "all_day": false
+ },
+ {
+  "source": "campo",
   "summary": "CAMPO: Technical Advisory Committee",
   "start": "2027-01-25T14:00:00-06:00",
   "end": "2027-01-25T16:00:00-06:00",
