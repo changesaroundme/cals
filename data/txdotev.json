@@ -516,7 +516,7 @@
   "status": "CONFIRMED",
   "kind": "regular",
   "uid": "txdotev-public-transportation-advisory-committee-20260506T1000@calendars.changesaroundme.com",
-  "description": "Posted location: Hybrid 6230 E Stassney Lane, Austin, TX 78744 Virtual\nVirtual: https://teams.microsoft.com/meet/29870380635343?p=vjefA51QvOXODSu3jz",
+  "description": "Posted location: Hybrid 6230 E Stassney Lane, Austin, TX 78744 Virtual\nHybrid 6230 E Stassney Lane, Austin, TX 78744 Virtual: https://teams.microsoft.com/meet/29870380635343?p=vjefA51QvOXODSu3jz",
   "all_day": false
  },
  {
@@ -802,7 +802,7 @@
   "status": "CONFIRMED",
   "kind": "regular",
   "uid": "txdotev-public-transportation-advisory-committee-20261119T1000@calendars.changesaroundme.com",
-  "description": "Posted location: Hybrid 6230 E Stassney Lane, Austin, TX 78744 Virtual\nVirtual: https://teams.microsoft.com/meet/283251340636123?p=j88336sjBBgKgIWdte",
+  "description": "Posted location: Hybrid 6230 E Stassney Lane, Austin, TX 78744 Virtual\nHybrid 6230 E Stassney Lane, Austin, TX 78744 Virtual: https://teams.microsoft.com/meet/283251340636123?p=j88336sjBBgKgIWdte",
   "all_day": false
  },
  {
@@ -817,6 +817,32 @@
   "uid": "txdotev-hm-statewide-transportation-improvement-program-120126-20261201@calendars.changesaroundme.com",
   "description": "Virtual meeting - online materials only; no fixed time (no in-person meeting)\nPublic comment deadline: 14 Dec 2026.\n\n\u2014\n\nPurpose: To receive comments on the proposed November 2026 Revision to the Statewide Transportation Improvement Program (STIP) for FY 2027-2030.\n\nDescription: The STIP identifies federally funded transportation projects included in the FY 2027\u20132030 Transportation Improvement Programs (TIPs) for each Metropolitan Planning Organization (MPO) in Texas. It also includes state and federally funded projects in nonattainment areas\u2014Dallas-Fort Worth, El Paso, Houston, and San Antonio\u2014as well as federally funded projects in rural areas outside MPO boundaries and other statewide programs.\nFederal law (Title 23 USC \u00a7\u00a7134 and 135) requires MPOs and states to develop TIPs and STIPs to secure federal transportation funding. These plans must be developed in cooperation with MPOs, transit operators, and local officials, and must include opportunities for public participation and approval by the Governor or designee.\nA copy of the proposed November 2026 Revision to the FY 2027\u20132030 STIP will be available for review at the STIP project page when this notice is published.\n\n\u2014\n\nVirtual meeting: https://teams.microsoft.com/meet/2328640466467019?p=QOjDHM6u7TpS6xx1Z3\n\nProject info: https://www.txdot.gov/inside-txdot/division/transportation-planning/stips.html",
   "all_day": true
+ },
+ {
+  "source": "txdotev",
+  "summary": "TxDOT: Public Transportation Advisory Committee",
+  "start": "2027-01-21T10:00:00",
+  "end": "2027-01-21T12:00:00",
+  "location": "TxDOT Stassney Campus Auditorium, 6230 E. Stassney Ln., Austin, TX 78744 (Teams option available)",
+  "url": "https://www.txdot.gov/about/advisory-committees/public-transportation-advisory-committee.html",
+  "status": "CONFIRMED",
+  "kind": "regular",
+  "uid": "txdotev-public-transportation-advisory-committee-20270121T1000@calendars.changesaroundme.com",
+  "description": "Agenda not yet posted (checked daily).\nPosted location: 6230 E Stassney Lane, Austin, TX 78744 (Duro Canyon Conference Room) Microsoft Teams meeting (virtual) Join: https://teams.microsoft.com/meet/2393602169034103?p=a5GRjdSR97ox4sqJq6 Meeting ID: 239 360 216 903 410 3 Passcode: rY3tA2RY\nMeeting join: https://teams.microsoft.com/meet/2393602169034103?p=a5GRjdSR97ox4sqJq6",
+  "all_day": false
+ },
+ {
+  "source": "txdotev",
+  "summary": "TxDOT: Public Transportation Advisory Committee",
+  "start": "2027-04-22T10:00:00",
+  "end": "2027-04-22T12:00:00",
+  "location": "TBD",
+  "url": "https://www.txdot.gov/about/advisory-committees/public-transportation-advisory-committee.html",
+  "status": "CONFIRMED",
+  "kind": "regular",
+  "uid": "txdotev-public-transportation-advisory-committee-20270422T1000@calendars.changesaroundme.com",
+  "description": "Agenda not yet posted (checked daily).\nPosted location: TBD",
+  "all_day": false
  },
  {
   "source": "txdotev",
