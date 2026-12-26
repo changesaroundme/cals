@@ -509,15 +509,15 @@
  {
   "source": "puc",
   "summary": "PUC: Office Closed",
-  "start": "2026-12-25T00:00:00",
-  "end": "2026-12-26T00:00:00",
+  "start": "2026-12-25",
+  "end": null,
   "location": "( Closed To Public )",
   "url": "https://www.puc.texas.gov/agency/calendar/AppointmentDetail.aspx?ID=1843",
   "status": "CONFIRMED",
   "kind": "regular",
   "uid": "puc-cal-1843-20261225@calendars.changesaroundme.com",
   "description": "Watch live or archived: https://www.puc.texas.gov/agency/calendar/broadcasts/",
-  "all_day": false
+  "all_day": true
  },
  {
   "source": "puc",
