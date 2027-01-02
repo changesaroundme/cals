@@ -1,0 +1,127 @@
+name: Web archive
+
+# The daily page archive (changesaroundme/web-archive), run here because this
+# repository holds the page list (sources.yaml) and receives the results
+# (docs/captures.json, docs/archive.json). Captures and documents are stored
+# in Cloudflare R2; a runner starts empty and pulls what it needs to compare
+# against (web-archive/cloud.py). Until Dec 2026 this ran on Ian's Mac.
+#
+# Needs repository secrets R2_ENDPOINT, R2_BUCKET, R2_ACCESS_KEY_ID and
+# R2_SECRET_ACCESS_KEY. Without them the job does nothing and stays green.
+on:
+  schedule:
+    - cron: "37 12 * * *"   # 6:37 AM Central (CST)
+  workflow_dispatch:
+    inputs:
+      args:
+        description: "archive_page.py arguments"
+        default: "--due"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: web-archive
+  cancel-in-progress: false
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+      R2_BUCKET: ${{ secrets.R2_BUCKET }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      R2_PUBLIC_URL: ${{ vars.R2_PUBLIC_URL || 'https://archive.changesaroundme.com' }}
+      CAM_CLOUD: "1"
+      CAM_HEALTH_FILE: /calendars/data/archive-health.json
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          path: calendars
+
+      - uses: actions/checkout@v5
+        with:
+          repository: changesaroundme/web-archive
+          path: web-archive
+
+      - name: Skip unless storage is configured
+        id: gate
+        run: |
+          if [ -z "$R2_BUCKET" ] || [ -z "$R2_ENDPOINT" ] || [ -z "$R2_ACCESS_KEY_ID" ] || [ -z "$R2_SECRET_ACCESS_KEY" ]; then
+            echo "R2 secrets are not set; nothing to do." >> "$GITHUB_STEP_SUMMARY"
+            echo "go=false" >> "$GITHUB_OUTPUT"
+          elif [ ! -f web-archive/cloud.py ]; then
+            echo "web-archive has no cloud.py yet; nothing to do." >> "$GITHUB_STEP_SUMMARY"
+            echo "go=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "go=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: docker/setup-buildx-action@v3
+        if: steps.gate.outputs.go == 'true'
+
+      - name: Build the runner image
+        if: steps.gate.outputs.go == 'true'
+        uses: docker/build-push-action@v6
+        with:
+          context: web-archive
+          tags: cam-webarchive
+          load: true
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+      - name: Pull the working copy from R2
+        if: steps.gate.outputs.go == 'true'
+        run: |
+          mkdir -p "$RUNNER_TEMP/archive"
+          docker run --rm \
+            -e R2_ENDPOINT -e R2_BUCKET -e R2_ACCESS_KEY_ID -e R2_SECRET_ACCESS_KEY -e R2_PUBLIC_URL -e CAM_CLOUD \
+            -v "$PWD/web-archive:/app:ro" -v "$RUNNER_TEMP/archive:/archive" -v "$PWD/calendars:/calendars" \
+            --entrypoint python cam-webarchive /app/cloud.py pull
+
+      - name: Archive pages
+        if: steps.gate.outputs.go == 'true'
+        # Page failures do not fail this step: they are listed in
+        # data/archive-health.json for the scheduled health check.
+        env:
+          ARGS: ${{ inputs.args || '--due' }}
+        run: |
+          docker run --rm --shm-size=2g \
+            -e R2_ENDPOINT -e R2_BUCKET -e R2_ACCESS_KEY_ID -e R2_SECRET_ACCESS_KEY -e R2_PUBLIC_URL -e CAM_CLOUD -e CAM_HEALTH_FILE \
+            -v "$PWD/web-archive:/app:ro" -v "$RUNNER_TEMP/archive:/archive" -v "$PWD/calendars:/calendars" \
+            cam-webarchive $ARGS
+          sudo chown -R "$(id -u):$(id -g)" calendars
+
+      - name: Report
+        if: steps.gate.outputs.go == 'true'
+        id: report
+        run: |
+          set +e
+          CAM_HEALTH_FILE=calendars/data/archive-health.json python3 web-archive/cloud.py report | tee -a "$GITHUB_STEP_SUMMARY"
+          echo "saved=$([ "${PIPESTATUS[0]}" = 0 ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+
+      - name: Commit capture times
+        if: steps.gate.outputs.go == 'true'
+        working-directory: calendars
+        run: |
+          git config user.name "calendar-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if [ "${{ steps.report.outputs.saved }}" = "true" ]; then
+            git add docs/captures.json docs/archive.json data/archive-health.json
+          else
+            # Storage failed: the captures never reached R2, so their times
+            # must not be recorded. Only the health file goes in.
+            git checkout -- docs/captures.json docs/archive.json 2>/dev/null || true
+            git add data/archive-health.json 2>/dev/null || true
+          fi
+          if git diff --cached --quiet; then
+            echo "Nothing to commit."
+          else
+            git commit -m "Update web archive ($(date -u +%Y-%m-%d))"
+            for i in 1 2 3 4; do
+              git pull --rebase origin main && git push && break
+              sleep $((i * 15))
+            done
+          fi

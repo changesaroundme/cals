@@ -11,9 +11,9 @@ Pages. The build runs at 11:17 and 23:17 UTC and on every push to `main`.
 
 **Subscribe: <https://changesaroundme.com/calendar>** — the canonical feed
 directory. The data itself is served from
-<https://changesaroundme.github.io/calendars/>, including the browsable
+<https://calendars.changesaroundme.com/>, including the browsable
 combined calendar at
-[`embed.html`](https://changesaroundme.github.io/calendars/embed.html).
+[`embed.html`](https://calendars.changesaroundme.com/embed.html).
 
 **Sources**
 
@@ -60,6 +60,32 @@ pull request runs the offline build as a parser-regression check.
 doubles as a change history of the underlying schedules — you can see exactly
 when a meeting appeared, moved, or was cancelled.
 
+## Health and the relay
+
+A live build never fails because one source misbehaved. Each problem (a
+blocked site, zero events parsed, a count that halved, nothing scheduled
+ahead) is written to `data/health.json` with the time it was first seen,
+and the feed for that source keeps its last good data. The run only goes
+red when the build itself crashes. A scheduled Claude health check reads
+`data/health.json` and the recent runs of this repo and `web-archive`, opens
+a fix pull request when it can, and asks Ian only when it needs him.
+`CAM_STRICT=1` restores the old fail-on-any-problem behavior; the PR check
+(`--offline`) always fails on a problem.
+
+Since 7 Dec 2026 Legistar (Austin council, CapMetro) refuses GitHub's
+runners. Requests to `*.legistar.com` go through `cam-relay`, a Cloudflare
+Worker in `relay/` deployed by `.github/workflows/relay.yml`. It needs two
+repository secrets, `CLOUDFLARE_API_TOKEN` (the "Edit Cloudflare Workers"
+template) and `CLOUDFLARE_ACCOUNT_ID`; the relay's own key is derived from
+the token. Without them the build fetches directly, as before.
+
+The daily web archive (`changesaroundme/web-archive`) also runs from here,
+in `.github/workflows/archive.yml`: it captures the `archive: yes` pages of
+`sources.yaml`, stores them in R2 and commits `docs/captures.json`,
+`docs/archive.json` and `data/archive-health.json`. It needs the secrets
+`R2_ENDPOINT`, `R2_BUCKET`, `R2_ACCESS_KEY_ID` and `R2_SECRET_ACCESS_KEY`,
+and does nothing without them.
+
 ## How it works
 
 ```
@@ -87,7 +113,7 @@ Design notes worth keeping in mind:
   keep their feeds' own UIDs (those feeds are the system of record).
 - **Health checks over silence.** A source yielding zero events, shrinking
   more than half versus its last snapshot, or with nothing ahead for more
-  than 45 days turns the Actions run red (within the 45 days it is a
+  than 45 days is recorded as a problem in `data/health.json` (within the 45 days it is a
   warning: a publisher that has not posted its next meeting yet is not a
   fault; sporadic sources like the legislature are exempt from the
   emptiness alarms altogether — quiet stretches are normal) — but
@@ -170,5 +196,12 @@ roughly in order: audit every source for past-event retention (Legistar
 orgs and the legislature keep their own history; CTRMA, the feeds, and
 the committee tables are unverified), promote the SOS open-meetings
 watcher from shadow mode to enrichment (times/addresses/agendas/
-cancellations onto existing events), and a custom domain
-(`calendars.changesaroundme.com`) before the URLs spread widely.
+cancellations onto existing events).
+
+**Addresses.** Since 3 Dec 2026 the feeds are served from the custom
+domain `calendars.changesaroundme.com` (set in `docs/CNAME`), so the feed
+addresses no longer depend on this repository's name or owner. The earlier
+address, `changesaroundme.github.io/calendars/`, stopped working that day
+when the repository moved to the `changesaroundme` organization as `cals`.
+Event IDs still end in `@calendars.changesaroundme.com`; do not change
+that suffix, or every event would duplicate for subscribers.

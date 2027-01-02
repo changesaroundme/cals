@@ -32,14 +32,21 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+      - name: Locate the relay
+        # Legistar refuses GitHub's runners; its requests go through the
+        # cam-relay Worker (relay/, deployed by relay.yml) when the
+        # Cloudflare secrets exist. No secrets -> no relay, plain fetches.
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: python relay/locate.py >> "$GITHUB_ENV"
+
       - name: Build calendars
-        id: build
-        # Capture failure instead of aborting: we still commit whatever was
-        # built, THEN fail the job so the red X flags an unhealthy source.
-        run: |
-          set +e
-          python build.py
-          echo "exitcode=$?" >> "$GITHUB_OUTPUT"
+        # Source problems (a blocked site, a parser finding nothing) do not
+        # fail this step: they are written to data/health.json, committed
+        # below, and picked up by the scheduled health check. Only a build
+        # that crashes outright fails the run.
+        run: python build.py
 
       - name: Commit updated calendars
         run: |
@@ -50,13 +57,8 @@ jobs:
             echo "No calendar changes today."
           else
             git commit -m "Update calendars ($(date -u +%Y-%m-%d))"
-            git pull --rebase origin main
-            git push
+            for i in 1 2 3 4; do
+              git pull --rebase origin main && git push && break
+              sleep $((i * 15))
+            done
           fi
-
-      - name: Fail if build was unhealthy
-        if: steps.build.outputs.exitcode != '0'
-        run: |
-          echo "Unhealthy sources this run (feeds still published):"
-          cat unhealthy.txt 2>/dev/null || echo "(see build log above)"
-          exit 1

@@ -16,9 +16,11 @@ Each source module implements fetch(session) for live and fetch_offline()
 for fixture builds; the fixture wiring lives with the parser it exercises.
 
 Health checks: a source that yields zero events, or that shrinks by more
-than half versus its last snapshot, marks the build unhealthy (exit 1) —
-the calendars still get written, but CI goes red so a silent page redesign
-can't quietly starve the feeds.
+than half versus its last snapshot, is a problem. Live builds record
+problems in data/health.json (with when each was first seen) and still
+exit 0, so one blocked site never turns the run red; the scheduled health
+check reads that file. Offline builds (the PR check) exit 1 on any problem,
+and CAM_STRICT=1 restores that for live builds.
 """
 from __future__ import annotations
 
@@ -32,7 +34,7 @@ from datetime import date, datetime, timedelta, timezone
 
 import requests
 
-from caltools import projects, registry, sourcespage
+from caltools import projects, registry, relay, sourcespage
 from caltools.ics import CENTRAL, emit
 from caltools.model import Event
 from sources import (atp, austin, campo, capmetro, ctrma, curated, lcra,
@@ -93,7 +95,7 @@ DERIVED_FEEDS = {
 }
 
 USER_AGENT = (
-    "cam-calendars/1.0 (+https://github.com/changesaroundme/calendars; "
+    "cam-calendars/1.0 (+https://github.com/changesaroundme/cals; "
     "ian@changesaroundme.com) public-meeting calendar builder"
 )
 
@@ -437,8 +439,9 @@ NETWORK_GRACE = timedelta(hours=20)
 _NETWORK_RE = re.compile(
     r"Connection refused|Read timed out|ConnectTimeout|timed out|Max retries exceeded"
     r"|RemoteDisconnected|Connection reset|Connection aborted|Temporary failure in name resolution"
-    r"|Name or service not known|too many 5\d\d error responses|\b50[234] Server Error")
-_EXC_START = re.compile(r"\s*[(:]?\s*(HTTPS?ConnectionPool|\('Connection|Connection|Read timed out|\[Errno)")
+    r"|Name or service not known|too many 5\d\d error responses|\b50[234] Server Error"
+    r"|\b403 Client Error|\b429 Client Error")
+_EXC_START = re.compile(r"\s*[(:]?\s*(HTTPS?ConnectionPool|\('Connection|Connection|Read timed out|\[Errno|40[39] Client Error)")
 
 
 def network_signature(problem: str) -> str | None:
@@ -472,9 +475,59 @@ def grace_network_failures(problems: list[str], health_path: pathlib.Path,
         else:
             warnings.append(prob)
     if current or seen:
-        health_path.write_text(json.dumps({"network": dict(sorted(current.items()))}, indent=1) + "\n")
+        try:
+            whole = json.loads(health_path.read_text())
+            whole = whole if isinstance(whole, dict) else {}
+        except (OSError, ValueError):
+            whole = {}
+        whole["network"] = dict(sorted(current.items()))
+        health_path.write_text(json.dumps(whole, indent=1) + "\n")
     return unhealthy, warnings
 
+
+
+def problem_source(problem: str) -> str:
+    """'capmetro: fetch failed (...)' -> 'capmetro'; 'sources.yaml ...' -> 'sources.yaml'."""
+    head = re.split(r"[:\s]", problem.strip(), maxsplit=1)[0]
+    return head or "build"
+
+
+def write_health(path: pathlib.Path, unhealthy: list[str], warnings: list[str],
+                 now: datetime) -> dict:
+    """The build's health ledger, data/health.json (committed every build).
+
+    Keeps the `network` first-failure map that grace_network_failures owns
+    and adds a readable report for whatever watches the pipeline:
+      status    "ok" | "degraded"
+      problems  [{source, severity: "error"|"warning", message, since}]
+    `since` is when this exact problem (numbers ignored) was first seen, so a
+    watcher can tell a one-off from something stuck for a week.
+    """
+    stamp = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+    try:
+        old = json.loads(path.read_text())
+    except (OSError, ValueError):
+        old = {}
+    if not isinstance(old, dict):
+        old = {}
+    seen = {p.get("key"): p.get("since") for p in old.get("problems", [])
+            if isinstance(p, dict)}
+    problems = []
+    for severity, items in (("error", unhealthy), ("warning", warnings)):
+        for msg in items:
+            key = network_signature(msg) or re.sub(r"\d+", "#", msg)[:160]
+            key = re.sub(r" \[failing since [^\]]*\]$", "", key)
+            problems.append({"source": problem_source(msg), "severity": severity,
+                             "message": msg, "key": key,
+                             "since": seen.get(key) or stamp})
+    report = {
+        "generated": stamp,
+        "status": "degraded" if problems else "ok",
+        "problems": problems,
+        "network": old.get("network", {}),
+    }
+    path.write_text(json.dumps(report, indent=1) + "\n")
+    return report
 
 def _selftest_network_grace() -> None:
     import tempfile
@@ -501,6 +554,20 @@ def _selftest_network_grace() -> None:
         assert json.loads(h.read_text()) == {"network": {}}             # recovered: cleared
         bad, warn = grace_network_failures([refused], h, t0 + timedelta(hours=23))
         assert bad == [] and warn == [refused]                          # a new blip starts over
+    # Legistar's content network refusing GitHub's runners (Dec 2026) is a
+    # network-class failure: graced, then tracked with its first-seen time.
+    blocked = ("capmetro: fetch failed (403 Client Error: Forbidden for url: "
+               "https://capmetrotx.legistar.com/Calendar.aspx)")
+    assert network_signature(blocked) == "capmetro: fetch failed"
+    with tempfile.TemporaryDirectory() as td:
+        h = pathlib.Path(td) / "health.json"
+        r = write_health(h, [parse], [blocked], t0)
+        assert r["status"] == "degraded" and [p["source"] for p in r["problems"]] == ["lcra", "capmetro"]
+        r = write_health(h, ["lcra: 0 events parsed"], [blocked + " [failing since x]"],
+                         t0 + timedelta(days=2))
+        assert all(p["since"] == "2026-09-25T12:00:00Z" for p in r["problems"])  # carried
+        r = write_health(h, [], [], t0 + timedelta(days=3))
+        assert r["status"] == "ok" and r["problems"] == []
 
 
 def main() -> int:
@@ -508,10 +575,13 @@ def main() -> int:
     if offline:
         _selftest_monotone_merge()  # the 2026-08-25 decay incident as a test
         _selftest_network_grace()
+        relay._selftest()
         _selftest_condense_mixed()  # the 2026-10-13 date-vs-datetime crash
         _selftest_quiet_grace()     # the 2026-12-02 nothing-posted-yet alarm
     now = datetime.now(timezone.utc)
-    session = requests.Session()
+    # Hosts that refuse GitHub's runners go through the relay when
+    # CAM_RELAY_URL/CAM_RELAY_KEY are set (caltools/relay.py); else plain.
+    session = requests.Session() if offline else relay.RelaySession()
     session.headers["User-Agent"] = USER_AGENT
     # Transient-flake armor for EVERY source (added 2026-08-14 after three
     # single-fetch flakes turned three builds red in five days: senate 8/9,
@@ -851,6 +921,7 @@ def main() -> int:
             print(f"[projects] page not written ({type(e).__name__}: {e})")
             unhealthy.append(f"projects.yaml page not written ({type(e).__name__}: {e})")
 
+    warnings: list[str] = []
     if not offline:
         unhealthy, warnings = grace_network_failures(unhealthy, data / "health.json", now)
         if warnings:
@@ -865,26 +936,30 @@ def main() -> int:
                     f.write("### Fetch failures (not failing the build yet)\n\n"
                             + "\n".join(f"- {p}" for p in warnings) + "\n\n")
 
+    if not offline:
+        write_health(data / "health.json", unhealthy, warnings, now)
+
     if unhealthy:
-        print("BUILD UNHEALTHY:\n  - " + "\n  - ".join(unhealthy))
-        # Surface the list where a red run is actually READ (Ian,
-        # 2026-08-25: the failure email said only "see build log above",
-        # so every soft flake looked like a crisis): one GitHub annotation
-        # per problem (top of the run page), the run's summary panel, and
-        # unhealthy.txt for the workflow's failure step to echo. All three are
-        # no-ops outside Actions.
+        print("SOURCES NEEDING ATTENTION (feeds still published):\n  - " + "\n  - ".join(unhealthy))
+        # A source problem is recorded, not raised: the run stays green and
+        # the problem lands in data/health.json, which the scheduled health
+        # check reads and acts on. Red runs (and the failure emails GitHub
+        # sends for them) are kept for a build that could not run at all
+        # (an exception escaping main) or an offline/PR check. Ian,
+        # 2026-12-13: "I keep getting build failed emails" -- every one was
+        # a blocked source whose feed was still being published.
         for prob in unhealthy:
-            print("::error title=Unhealthy source::"
+            print("::warning title=Source needs attention::"
                   + prob.replace("%", "%25").replace("\n", " "))
         summary = os.environ.get("GITHUB_STEP_SUMMARY")
         if summary:
             with open(summary, "a") as f:
-                f.write("### Unhealthy sources (feeds still published)\n\n"
+                f.write("### Sources needing attention (feeds still published)\n\n"
                         + "\n".join(f"- {p}" for p in unhealthy) + "\n")
         (ROOT / "unhealthy.txt").write_text("\n".join(unhealthy) + "\n")
-        return 1
+        if offline or os.environ.get("CAM_STRICT") == "1":
+            return 1
     return 0
-
 
 if __name__ == "__main__":
     raise SystemExit(main())
